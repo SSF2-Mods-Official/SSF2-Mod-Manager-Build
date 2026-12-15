@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "swf",
+            "request": "launch",
+            "name": "Launch SWF",
+            "extdir": "../../../.as3mxml-unpackaged-anes",
+            "program": "../../../../SSF2 Shell Base/Build/SSF2-app.xml",
+            "runtimeExecutable": "${config:as3mxml.sdk.framework}\\bin\\adl.exe",
+            "asconfigPath": "asconfig.json",
+            "preLaunchTask": "Prepare AIR debug",
+            "postDebugTask": "Restore AIR debug"
+        }
+    ]
+}

@@ -1,0 +1,125 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "actionscript",
+			"debug": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [],
+			"label": "ActionScript: compile debug - asconfig.json"
+		},
+		{
+			"type": "actionscript",
+			"debug": false,
+			"group": "build",
+			"problemMatcher": [],
+			"label": "ActionScript: compile release - asconfig.json"
+		},
+		{
+			"type": "shell",
+			"label": "ActionScript: clean - asconfig.json",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/clean_starter.ps1"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"type": "shell",
+			"label": "Prepare AIR debug overlay",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/prepare_air_debug.ps1"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Prepare AIR debug",
+			"dependsOrder": "sequence",
+			"dependsOn": [
+				"ActionScript: compile debug - asconfig.json",
+				"Prepare AIR debug overlay"
+			],
+			"type": "shell",
+			"command": "echo",
+			"args": [
+				"AIR debug overlay applied to SSF2 Shell"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"type": "shell",
+			"label": "Restore AIR debug",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/restore_air_debug.ps1"
+			],
+			"problemMatcher": [],
+			"presentation": {
+				"reveal": "silent",
+				"panel": "shared",
+				"showReuseMessage": false
+			}
+		},
+		{
+			"type": "shell",
+			"label": "Decompile Engine2",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/decompile_engine2.ps1"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"type": "shell",
+			"label": "Compile Engine2",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/compile_engine2.ps1"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"type": "shell",
+			"label": "Adobe AIR: package Windows release (captive runtime) - asconfig.json",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}/tools/package_windows.ps1"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

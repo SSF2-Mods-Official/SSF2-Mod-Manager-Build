@@ -1,0 +1,55 @@
+{
+  "session": "swf-import",
+  "total_ms": 7022.92,
+  "total_s": 7.023,
+  "timers": [
+    {
+      "name": "parse_swf",
+      "elapsed_ms": 1.98,
+      "count": 1
+    },
+    {
+      "name": "catalog_swf_tags",
+      "elapsed_ms": 37.58,
+      "count": 1
+    },
+    {
+      "name": "decompile_scripts",
+      "elapsed_ms": 1098.89,
+      "count": 1
+    },
+    {
+      "name": "build_all",
+      "elapsed_ms": 5707.01,
+      "count": 1
+    },
+    {
+      "name": "build_main_timeline",
+      "elapsed_ms": 0.5,
+      "count": 1
+    },
+    {
+      "name": "embed_bitmap_data",
+      "elapsed_ms": 113.66,
+      "count": 1
+    },
+    {
+      "name": "to_n2d_json",
+      "elapsed_ms": 0.06,
+      "count": 1
+    }
+  ],
+  "counters": {
+    "swf_tags": 609,
+    "scripts": 191,
+    "frame_scripts": 0,
+    "libraries": 504,
+    "scripts_after_normalize": 33,
+    "output_libraries": 505
+  },
+  "sizes": {
+    "input_swf": "2.43 MB",
+    "input_swf_bytes": 2549090
+  },
+  "notes": []
+}

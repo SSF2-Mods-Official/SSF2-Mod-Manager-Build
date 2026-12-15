@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    "source-path": [
+      "../../../../SSF2 Shell/data/engine/booter"
+    ],
+    "output": ".debug/SSF2.swf",
+    "default-frame-rate": 30,
+    "default-background-color": "#000000",
+    "default-size": {
+      "width": 640,
+      "height": 360
+    },
+    "target-player": "32.0",
+    "optimize": true,
+    "strict": false,
+    "warnings": false,
+    "verbose-stacktraces": false
+  },
+  "mainClass": "Bootstrap",
+  "config": "air",
+  "application": "SSF2-app.xml",
+  "airOptions": {
+    "windows": {
+      "target": "bundle",
+      "output": ".ssf2-air-out",
+      "files": [
+        {
+          "file": "icons",
+          "path": "icons"
+        },
+        {
+          "file": "discord_game_sdk64.dll",
+          "path": "discord_game_sdk.dll"
+        },
+        {
+          "file": "../../SSF2 Shell/install",
+          "path": "install"
+        },
+        {
+          "file": "../../SSF2 Shell/Read me if the game won't open.txt",
+          "path": "Read me if the game won't open.txt"
+        }
+      ],
+      "signingOptions": {
+        "keystore": "SSF2.p12",
+        "storetype": "pkcs12",
+        "tsa": "none"
+      },
+      "extdir": [
+        "."
+      ]
+    }
+  }
+}

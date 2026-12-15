@@ -1,0 +1,16 @@
+{
+  "as3mxml.sdk.framework": "C:\\Users\\glwex\\Documents\\GitHub\\Next2Flash\\toolchain\\aflex_lite",
+  "as3mxml.java.path": "C:\\Users\\glwex\\Documents\\GitHub\\Next2Flash\\toolchain\\jre\\bin\\java.exe",
+  "ssf2Stream.debugFolder": "C:\\Users\\glwex\\Documents\\GitHub\\SSF2 Shell Base\\Build",
+  "npm.exclude": [
+    "**/node_modules/**",
+    "**/ssf2-stream-extension",
+    "**/tools/ssf2-stream-extension"
+  ],
+  "ssf2Stream.launchOnVscStartup": true,
+  "ssf2Stream.autoOpenOnDebug": true,
+  "ssf2Stream.focusDebugConsole": true,
+  "ssf2Stream.inputForwarding": false,
+  "ssf2Stream.fps": 30,
+  "ssf2Stream.jpegQuality": 85
+}

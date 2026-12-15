@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+**/__pycache__/
+*.pyc
+.cursor/
+.as3mxml-unpackaged-anes/
+.ssf2-data-stash/
+.ssf2-air-out/
+
+# Regenerable engine2 export — not needed to play
+build/data/engine/decompiled/
+expansions/engine/decompiled/
