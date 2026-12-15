@@ -3,3 +3,5 @@ temp/
 **/temp/
 Build/expansions/
 SSF2 Shell/expansions/
+# Files Check for Updates set aside because the update replaced them.
+runtime/update-backup/
