@@ -6,12 +6,12 @@ No separate .NET install. The exe is single-file.
 
 What is in the folder:
   SSF2ModManager.exe
-  Build\          the game (SSF2 Shell). No saved expansion mods.
+  SSF2 Shell\     the game. No saved expansion mods.
   runtime\        ffmpeg, jre, and ffdec, next to the exe
   Next2Flash\     compile tools, next to the exe
 
 The first launch with no saved game folder in %AppData%\SSF2ModManager\
-uses the sibling Build folder. It does not ask you to pick a folder.
+uses the sibling SSF2 Shell folder. It does not ask you to pick a folder.
 
 Windows SmartScreen may say Windows protected your PC, because this
 build is not signed. Click More info, then Run anyway.
