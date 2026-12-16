@@ -1,0 +1,67 @@
+name: Bug Report
+description: Report a bug or issue in the SSF2 Mod Manager Test Build
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which area of Mod Manager or SSF2 Shell is affected?
+      options:
+        - Stage Import / .ssf / .swf
+        - Rivals of Aether (RoA) Stage / Buddy
+        - Crusade Stage
+        - Menu Background
+        - Gameplay / In-Game
+        - Launcher / Downloads / 1-Click
+        - Check for Updates
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear description of the bug.
+      placeholder: Describe what went wrong...
+    validations:
+      required: true
+  - type: input
+    id: mod_link
+    attributes:
+      label: Mod / Stage Link or File Name
+      description: GameBanana URL, Steam Workshop ID/URL, or file name (e.g., DAT70.ssf).
+      placeholder: "https://gamebanana.com/mods/... or file name"
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: How can we reproduce this?
+      placeholder: |
+        1. Open SSF2ModManager.exe
+        2. Go to ...
+        3. Click ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs Actual Behavior
+      description: What did you expect to happen, and what actually happened?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight Checks
+      options:
+        - label: I ran Check for Updates.exe (with Mod Manager closed) and am on the latest test build.
+          required: true
+        - label: I checked existing issues to make sure this isn't a duplicate.
+          required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots
+      description: Drag and drop screenshots here, or paste relevant lines from %AppData%\SSF2ModManager-Tester\debug.log.
