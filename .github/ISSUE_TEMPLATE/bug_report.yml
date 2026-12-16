@@ -9,13 +9,20 @@ body:
       label: Category
       description: Which area of Mod Manager or SSF2 Shell is affected?
       options:
-        - Stage Import / .ssf / .swf
-        - Rivals of Aether (RoA) Stage / Buddy
-        - Crusade Stage
-        - Menu Background
-        - Gameplay / In-Game
-        - Launcher / Downloads / 1-Click
+        - Launcher / UI / Settings
+        - Download Mods / Queue / 1-Click
         - Check for Updates
+        - Stage Import / .ssf / .swf
+        - Rivals of Aether (RoA) Stage
+        - Rivals of Aether (RoA) Buddy
+        - SSB Crusade Stage
+        - Character Import / Cloning
+        - CSS / Stage Select Editor
+        - Custom Colors / Palette Maker
+        - Music / Audio / Playlists
+        - Menu Background / Visuals
+        - Controls / Profiles
+        - Gameplay / In-Game Crash
         - Other
     validations:
       required: true
