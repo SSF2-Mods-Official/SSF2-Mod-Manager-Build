@@ -17,7 +17,7 @@
 
 ## Download Mods & 1-Click Installs
 
-- **Multi-Source Mod Browser:** Browse and install directly from **GameBanana** (Characters, Stages, Events, Music, Intros, Tutorials, and General Mods) and the **YouTube Archive** (curated YouTube releases with verified download links). Older 0.9b mods are hidden by default, with an option to show them if you want.
+- **Multi-Source Mod Browser:** Browse and install directly from **GameBanana** (Characters, Stages, Events, Music, Intros, Tutorials, and General Mods) and the **YouTube Archive** (curated YouTube releases with verified download links).
 - **Cross-Game Ports:** Browse and install **Super Smash Bros. Crusade Stages**, **Rivals of Aether Stages**, and **Rivals of Aether Buddies**, plus dedicated buttons to import RoA Workshop stages and buddies.
 - **Download Queue:** Queue up multiple mods while browsing and batch-install them all at once.
 - **1-Click Installs (`ssf2mm:` links):** Click 1-Click Install buttons on GameBanana to send downloads straight into Mod Manager.
