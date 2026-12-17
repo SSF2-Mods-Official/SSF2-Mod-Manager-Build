@@ -1,5 +1,7 @@
 # SSF2 test build
 
+> **Want to see everything SSF2 Mod Manager can do?** Read the **[Features Guide](features.md)**.
+
 You need a GitHub account that was invited to this private test.
 
 ## First time
