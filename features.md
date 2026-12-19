@@ -92,7 +92,7 @@ Instead of replacing whole game files, engine mods plug into the game through th
 
 - **Hooks (`host.addHook`):** Subscribe to game lifecycle and combat events such as `MATCH_START`, `BEFORE_APPLY_DAMAGE`, `BEFORE_KO`, `MENU_SHOW`, `RUMBLE`, and `CAMERA_UPDATE`.
 - **Patches (`host.patch`):** Override specific engine functions such as `calcKnockback`, `calcHitStun`, `calcDamageRatio`, `playMusic`, and palette/costume callbacks.
-- **Class Replacements & Extras (`host.replaceClass`, `host.addKeyListener`, `host.emit`):** Swap engine classes by reference, intercept keyboard input (returning `true` consumes the key), and register custom rows in the in-game **F1 Mod Menu** using `host.emit("mod_menu.register", ...)`.
+- **Class Replacements & Extras (`host.replaceClass`, `host.addKeyListener`, `host.emit`):** Swap engine classes by reference, intercept keyboard input (returning `true` consumes the key), and communicate with built-in shell mods (such as opening the in-game **Options → Mods** hub with `host.emit("mod_menu.open")`).
 
 Each mod runs inside its own child `ApplicationDomain` so its classes and statics stay isolated from other mods, and it can be toggled on or off in **Manage Mods** (stored in `info.json` as `"enabled"`) or live-reloaded without modifying base game files.
 
