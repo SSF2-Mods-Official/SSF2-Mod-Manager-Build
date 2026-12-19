@@ -192,13 +192,6 @@
       "file_pub": "DAT64.ssf"
     },
     "empty3": {},
-    "goku": {
-      "file": "goku.swf",
-      "name": "Goku",
-      "guid": "5652e175-9647-4342-a726-105cb4fab89a",
-      "seriesIcon": "DragonBallsign",
-      "file_pub": "DAT278.ssf"
-    },
     "gameandwatch": {
       "file": "gameandwatch.swf",
       "name": "Mr. Game & Watch",
@@ -986,425 +979,251 @@
       "file_pub": "DAT_CUSTOM_ssf2_great_bay.ssf",
       "guid": "07555459-a3b3-442d-9ca9-7c5fa3f8691d"
     },
-    "Basketball_Court": {
-      "file": "expansions/stages/Basketball Court/Basketball Court.swf",
-      "name": "Basketball Court",
-      "file_pub": "DAT_CUSTOM_Basketball_Court.ssf",
-      "guid": "ab62f6b0-fe23-43ea-a519-f9087dcd10c9"
-    },
-    "Bramble_Blast": {
-      "file": "expansions/stages/Bramble Blast/Bramble Blast.swf",
-      "name": "Bramble Blast",
-      "file_pub": "DAT_CUSTOM_Bramble_Blast.ssf",
-      "guid": "59661aa7-28ee-4981-b9cb-6d324b484f52"
-    },
-    "Connect_4": {
-      "file": "expansions/stages/Connect 4/Connect 4.swf",
-      "name": "Connect 4",
-      "file_pub": "DAT_CUSTOM_Connect_4.ssf",
-      "guid": "5473c555-50e2-4745-b6f7-fc7cefbdf7ff"
-    },
-    "Cherry_Grove___Birch_Forest___LEGO_Minecraft": {
-      "file": "expansions/stages/Cherry Grove & Birch Forest - LEGO Minecraft/Cherry Grove & Birch Forest - LEGO Minecraft.swf",
-      "name": "Cherry Grove & Birch Forest - LEGO Minecraft",
-      "file_pub": "DAT_CUSTOM_Cherry_Grove___Birch_Forest___LEGO_Minecraft.ssf",
-      "guid": "2035c4a1-9489-47b3-9313-f672167edd18"
-    },
-    "Championship_II": {
-      "file": "expansions/stages/Championship II/Championship II.swf",
-      "name": "Championship II",
-      "file_pub": "DAT_CUSTOM_Championship_II.ssf",
-      "guid": "f7b24066-85ae-4947-8f22-f50ed2128dbd"
-    },
-    "Falcon_s_Realm_EX": {
-      "file": "expansions/stages/Falcon's Realm EX/Falcon's Realm EX.swf",
-      "name": "Falcon's Realm EX",
-      "file_pub": "DAT_CUSTOM_Falcon_s_Realm_EX.ssf",
-      "guid": "91ec32d9-8172-4fe2-bda0-aeef24315d6c"
-    },
-    "Fantasy_Night_Scroll": {
-      "file": "expansions/stages/Fantasy Night Scroll/Fantasy Night Scroll.swf",
-      "name": "Fantasy Night Scroll",
-      "file_pub": "DAT_CUSTOM_Fantasy_Night_Scroll.ssf",
-      "guid": "4d2805b0-c045-46f1-bc8d-0579904e0c10"
-    },
-    "Gerudo_Desert___The_Legend_of_Zelda_Breath_of_the_WildTears_of_the_Kingdom": {
-      "file": "expansions/stages/Gerudo Desert - The Legend of Zelda Breath of the WildTears of the Kingdom/Gerudo Desert - The Legend of Zelda Breath of the WildTears of the Kingdom.swf",
-      "name": "Gerudo Desert - The Legend of Zelda: Breath of the Wild/Tears of the Kingdom",
-      "file_pub": "DAT_CUSTOM_Gerudo_Desert___The_Legend_of_Zelda_Breath_of_the_WildTears_of_the_Kingdom.ssf",
-      "guid": "b9442112-e59a-4f40-9842-3e2cc1ff131e"
-    },
-    "Green_Hill_Zone___Sonic_the_Hedgehog": {
-      "file": "expansions/stages/Green Hill Zone - Sonic the Hedgehog/Green Hill Zone - Sonic the Hedgehog.swf",
-      "name": "Green Hill Zone - Sonic the Hedgehog",
-      "file_pub": "DAT_CUSTOM_Green_Hill_Zone___Sonic_the_Hedgehog.ssf",
-      "guid": "f03ed38a-72e2-4627-98b2-d76168754b42"
-    },
-    "Harbourtown": {
-      "file": "expansions/stages/Harbourtown/Harbourtown.swf",
-      "name": "Harbourtown",
-      "file_pub": "DAT_CUSTOM_Harbourtown.ssf",
-      "guid": "309dfd83-1774-47b9-97a2-7b6b85cb389a"
-    },
-    "Gym_Leader_Castle": {
-      "file": "expansions/stages/Gym Leader Castle/Gym Leader Castle.swf",
-      "name": "Gym Leader Castle",
-      "file_pub": "DAT_CUSTOM_Gym_Leader_Castle.ssf",
-      "guid": "3187c086-75ea-42fd-b80e-f50cf9d1e0c5"
-    },
-    "iHop__FGC_Edition_": {
-      "file": "expansions/stages/iHop (FGC Edition)/iHop (FGC Edition).swf",
-      "name": "iHop (FGC Edition)",
-      "file_pub": "DAT_CUSTOM_iHop__FGC_Edition_.ssf",
-      "guid": "7427bcb9-ac24-41d7-a076-29a1be8f4b08"
-    },
-    "King_Golem_s_Chamber": {
-      "file": "expansions/stages/King Golem’s Chamber/King Golem’s Chamber.swf",
-      "name": "King Golem’s Chamber",
-      "file_pub": "DAT_CUSTOM_King_Golem_s_Chamber.ssf",
-      "guid": "296fb2ed-9a27-4135-af21-f3dc28354112"
-    },
-    "LEGO_Wii": {
-      "file": "expansions/stages/LEGO Wii/LEGO Wii.swf",
-      "name": "LEGO Wii",
-      "file_pub": "DAT_CUSTOM_LEGO_Wii.ssf",
-      "guid": "0848070c-562d-4110-a803-e928f66a6e14"
-    },
-    "Kumikyoku": {
-      "file": "expansions/stages/Kumikyoku/Kumikyoku.swf",
-      "name": "Kumikyoku",
-      "file_pub": "DAT_CUSTOM_Kumikyoku.ssf",
-      "guid": "81a23f65-1b60-4e71-b5c4-8c866f1cf352"
-    },
-    "Lightning_Battle__Chapter_14____LEGO_Kid_Icarus_Uprising": {
-      "file": "expansions/stages/Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising/Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising.swf",
-      "name": "Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising",
-      "file_pub": "DAT_CUSTOM_Lightning_Battle__Chapter_14____LEGO_Kid_Icarus_Uprising.ssf",
-      "guid": "077e7768-4eb6-486e-9388-b19a10307760"
-    },
-    "Mesagoza": {
-      "file": "expansions/stages/Mesagoza/Mesagoza.swf",
-      "name": "Mesagoza",
-      "file_pub": "DAT_CUSTOM_Mesagoza.ssf",
-      "guid": "df2e609a-b2f8-4247-baae-dcf0b6b8f27f"
-    },
-    "Mirror_World_Hub": {
-      "file": "expansions/stages/Mirror World Hub/Mirror World Hub.swf",
-      "name": "Mirror World Hub",
-      "file_pub": "DAT_CUSTOM_Mirror_World_Hub.ssf",
-      "guid": "f3fbdc09-b117-45ea-a3d6-6a17b28e4e23"
-    },
-    "Mushroom_Kingdom___Super_Mario_Bros": {
-      "file": "expansions/stages/Mushroom Kingdom - Super Mario Bros/Mushroom Kingdom - Super Mario Bros.swf",
-      "name": "Mushroom Kingdom - Super Mario Bros.",
-      "file_pub": "DAT_CUSTOM_Mushroom_Kingdom___Super_Mario_Bros.ssf",
-      "guid": "d75ab0de-1705-4682-b78d-b7659336107d"
-    },
-    "Night_of_Fate": {
-      "file": "expansions/stages/Night of Fate/Night of Fate.swf",
-      "name": "Night of Fate",
-      "file_pub": "DAT_CUSTOM_Night_of_Fate.ssf",
-      "guid": "55ade06c-65b7-4f0e-96c8-8083254b8146"
-    },
-    "NYC_Sewer_System": {
-      "file": "expansions/stages/NYC Sewer System/NYC Sewer System.swf",
-      "name": "NYC Sewer System",
-      "file_pub": "DAT_CUSTOM_NYC_Sewer_System.ssf",
-      "guid": "ea90fb7b-0424-42d3-aaad-10f2ab0acf34"
-    },
-    "FFX_Dreams_End": {
-      "file": "expansions/stages/FFX Dreams End/FFX Dreams End.swf",
-      "name": "FFX Dreams End",
-      "file_pub": "DAT_CUSTOM_FFX_Dreams_End.ssf",
-      "guid": "0569fb88-c070-4314-84c4-49823caa96d9"
-    },
-    "Pyramid_Cave": {
-      "file": "expansions/stages/Pyramid Cave/Pyramid Cave.swf",
-      "name": "Pyramid Cave",
-      "file_pub": "DAT_CUSTOM_Pyramid_Cave.ssf",
-      "guid": "813a6979-809a-4a3a-b687-9a250d10083a"
-    },
-    "Route_225": {
-      "file": "expansions/stages/Route 225/Route 225.swf",
-      "name": "Route 225",
-      "file_pub": "DAT_CUSTOM_Route_225.ssf",
-      "guid": "3be4d9fd-9323-4f78-ba61-adc8a5d8929a"
-    },
-    "Shenlin_Park___Freedom_Planet_2": {
-      "file": "expansions/stages/Shenlin Park - Freedom Planet 2/Shenlin Park - Freedom Planet 2.swf",
-      "name": "Shenlin Park - Freedom Planet 2",
-      "file_pub": "DAT_CUSTOM_Shenlin_Park___Freedom_Planet_2.ssf",
-      "guid": "7b162b0e-6ab1-4aa5-8ef4-2cdcc34368c2"
-    },
-    "Snowpoint_Temple": {
-      "file": "expansions/stages/Snowpoint Temple/Snowpoint Temple.swf",
-      "name": "Snowpoint Temple",
-      "file_pub": "DAT_CUSTOM_Snowpoint_Temple.ssf",
-      "guid": "90e8c4cf-5507-485d-ae54-b1a002f108b1"
-    },
-    "Stooge_Mac_Bank": {
-      "file": "expansions/stages/Stooge Mac Bank/Stooge Mac Bank.swf",
-      "name": "Stooge Mac Bank",
-      "file_pub": "DAT_CUSTOM_Stooge_Mac_Bank.ssf",
-      "guid": "5f1a2007-1a28-499c-bc2c-06c725cdfd7f"
-    },
-    "The_Dark_Forest": {
-      "file": "expansions/stages/The Dark Forest/The Dark Forest.swf",
-      "name": "The Dark Forest",
-      "file_pub": "DAT_CUSTOM_The_Dark_Forest.ssf",
-      "guid": "5603bf29-8574-41ef-b54c-dd02414cd41e"
-    },
-    "The_Kitchen": {
-      "file": "expansions/stages/The Kitchen/The Kitchen.swf",
-      "name": "The Kitchen",
-      "file_pub": "DAT_CUSTOM_The_Kitchen.ssf",
-      "guid": "765f972f-e081-48f9-87eb-0119e4b1f19d"
-    },
-    "Toad_Tower": {
-      "file": "expansions/stages/Toad Tower/Toad Tower.swf",
-      "name": "Toad Tower",
-      "file_pub": "DAT_CUSTOM_Toad_Tower.ssf",
-      "guid": "a2be6e94-f87c-42dd-bd19-f8eaa16d5504"
-    },
-    "Windy_Valley": {
-      "file": "expansions/stages/Windy Valley/Windy Valley.swf",
-      "name": "Windy Valley",
-      "file_pub": "DAT_CUSTOM_Windy_Valley.ssf",
-      "guid": "992e9cc2-3930-4f40-8562-c05572d19c1d"
-    },
-    "Twilight_Town": {
-      "file": "expansions/stages/Twilight Town/Twilight Town.swf",
-      "name": "Twilight Town",
-      "file_pub": "DAT_CUSTOM_Twilight_Town.ssf",
-      "guid": "64882c32-6c75-46bc-a6ed-cb690fa50381"
-    },
-    "Extraction_Point": {
-      "file": "expansions/stages/Extraction Point/Extraction Point.swf",
-      "name": "Extraction Point",
-      "file_pub": "DAT_CUSTOM_Extraction_Point.ssf",
-      "guid": "a2a81d22-66be-45f9-9aa1-bebe440534f1"
-    },
-    "Cape_Claw": {
-      "file": "expansions/stages/Cape Claw/Cape Claw.swf",
-      "name": "Cape Claw",
-      "file_pub": "DAT_CUSTOM_Cape_Claw.ssf",
-      "guid": "019b5c3e-a590-4577-a5ff-09d043caef34"
-    },
-    "Infinite_Glacier": {
-      "file": "expansions/stages/Infinite Glacier/Infinite Glacier.swf",
-      "name": "Infinite Glacier",
-      "file_pub": "DAT_CUSTOM_Infinite_Glacier.ssf",
-      "guid": "06ecc3fc-bed6-4111-a186-645cb1362aae"
-    },
-    "Maple_Treeway": {
-      "file": "expansions/stages/Maple Treeway/Maple Treeway.swf",
-      "name": "Maple Treeway",
-      "file_pub": "DAT_CUSTOM_Maple_Treeway.ssf",
-      "guid": "d028827d-5347-4bc2-b6a4-a8b9f467f233"
-    },
-    "Ganon_s_Tower": {
-      "file": "expansions/stages/Ganon's Tower/Ganon's Tower.swf",
-      "name": "Ganon's Tower",
-      "file_pub": "DAT_CUSTOM_Ganon_s_Tower.ssf",
-      "guid": "633f5481-4b3a-43d9-917b-856757deaa20"
-    },
-    "Lost_Woods": {
-      "file": "expansions/stages/Lost Woods/Lost Woods.swf",
-      "name": "Lost Woods",
-      "file_pub": "DAT_CUSTOM_Lost_Woods.ssf",
-      "guid": "bced8a16-056f-4822-869e-32415456efc1"
-    },
-    "Haunted_House": {
-      "file": "expansions/stages/Haunted House/Haunted House.swf",
-      "name": "Haunted House",
-      "file_pub": "DAT_CUSTOM_Haunted_House.ssf",
-      "guid": "c44dae9c-0945-4b80-beb4-823be4c8d515"
-    },
-    "Great_Plateau_Tower": {
-      "file": "expansions/stages/Great Plateau Tower/Great Plateau Tower.swf",
-      "name": "Great Plateau Tower",
-      "file_pub": "DAT_CUSTOM_Great_Plateau_Tower.ssf",
-      "guid": "fd72b8d8-85b7-4549-94b0-ec51c7c864cb"
-    },
-    "SmallBig_Battlefield": {
-      "file": "expansions/stages/SmallBig Battlefield/SmallBig Battlefield.swf",
-      "name": "Small/Big Battlefield",
-      "file_pub": "DAT_CUSTOM_SmallBig_Battlefield.ssf",
-      "guid": "5c9652aa-ff86-4b04-b7f2-a6d790f18ea2"
-    },
-    "Night_Walk": {
-      "file": "expansions/stages/Night Walk/Night Walk.swf",
-      "name": "Night Walk",
-      "file_pub": "DAT_CUSTOM_Night_Walk.ssf",
-      "guid": "1fa0a59f-f668-4347-944f-8c5ad1e2aca3"
-    },
-    "Cold_Place": {
-      "file": "expansions/stages/Cold Place/Cold Place.swf",
-      "name": "Cold Place",
-      "file_pub": "DAT_CUSTOM_Cold_Place.ssf",
-      "guid": "3b8895ea-bdbc-431b-a1ab-e98b66753a26"
-    },
-    "Lakeside_Glade": {
-      "file": "expansions/stages/Lakeside Glade/Lakeside Glade.swf",
-      "name": "Lakeside Glade",
-      "file_pub": "DAT_CUSTOM_Lakeside_Glade.ssf",
-      "guid": "ea4542b8-0c46-4c30-b906-66ddda46d3ce"
-    },
-    "Flower_Mountain_City": {
-      "file": "expansions/stages/Flower Mountain City/Flower Mountain City.swf",
-      "name": "Flower Mountain City",
-      "file_pub": "DAT_CUSTOM_Flower_Mountain_City.ssf",
-      "guid": "27878c6a-347d-43b8-ad43-e72529672398"
-    },
-    "The_Gardens": {
-      "file": "expansions/stages/The Gardens/The Gardens.swf",
-      "name": "The Gardens",
-      "file_pub": "DAT_CUSTOM_The_Gardens.ssf",
-      "guid": "9ec76a06-6a0c-464e-8ab9-2156d3c1e52d"
-    },
-    "Umbra_Clock_Tower": {
-      "file": "expansions/stages/Umbra Clock Tower/Umbra Clock Tower.swf",
-      "name": "Umbra Clock Tower",
-      "file_pub": "DAT_CUSTOM_Umbra_Clock_Tower.ssf",
-      "guid": "505e16ca-5fcf-47da-8e88-005506f50813"
-    },
     "SSF2_v0_9b_Mod_Umbra_Clock_Tower": {
       "file": "expansions/stages/SSF2 v0.9b Mod Umbra Clock Tower/SSF2 v0.9b Mod Umbra Clock Tower.swf",
       "name": "SSF2 v0.9b Mod: Umbra Clock Tower",
       "file_pub": "DAT_CUSTOM_SSF2_v0_9b_Mod_Umbra_Clock_Tower.ssf",
       "guid": "fe4fc12a-a3c2-43b6-8bfa-0c9feb620a8e"
     },
-    "Concert_Stage": {
-      "file": "expansions/stages/Concert Stage/Concert Stage.swf",
-      "name": "Concert Stage",
-      "file_pub": "DAT_CUSTOM_Concert_Stage.ssf",
-      "guid": "530f77dd-6503-4979-acf0-b62342de7458"
-    },
-    "Captain_Blue_Begins_": {
-      "file": "expansions/stages/Captain Blue Begins!/Captain Blue Begins!.swf",
-      "name": "Captain Blue Begins!",
-      "file_pub": "DAT_CUSTOM_Captain_Blue_Begins_.ssf",
-      "guid": "fb91614e-62b2-4057-8e39-235685c2eb22"
-    },
-    "simpson_house": {
-      "file": "expansions/stages/simpson house/simpson house.swf",
-      "name": "simpson house",
-      "file_pub": "DAT_CUSTOM_simpson_house.ssf",
-      "guid": "3ddbce67-5ef7-4fca-93ab-5d87ad5d3fd7"
-    },
-    "Lorule_Castle": {
-      "file": "expansions/stages/Lorule Castle/Lorule Castle.swf",
-      "name": "Lorule Castle",
-      "file_pub": "DAT_CUSTOM_Lorule_Castle.ssf",
-      "guid": "d60ea793-823d-46f1-b225-df64855bb5c4"
-    },
-    "lorulecastle": {
-      "file": "expansions/stages/lorulecastle/lorulecastle.swf",
-      "name": "Bigger Lorule Castle",
-      "file_pub": "DAT_CUSTOM_lorulecastle.ssf",
-      "guid": "a6c6df40-45fa-492c-8e87-c76baa51561d"
-    },
-    "dustbowl": {
-      "file": "expansions/stages/dustbowl/dustbowl.swf",
-      "name": "Dust Bowl",
-      "file_pub": "DAT_CUSTOM_dustbowl.ssf",
-      "guid": "01cecd09-0807-4e2c-aa79-a703e735e146"
-    },
-    "You_Can_t_Run": {
-      "file": "expansions/stages/You Can't Run/You Can't Run.swf",
-      "name": "You Can't Run",
-      "file_pub": "DAT_CUSTOM_You_Can_t_Run.ssf",
-      "guid": "9a78a1d1-e3bb-4553-a8e8-d9d3e5f7fc78"
-    },
-    "top_tower_the_lair": {
-      "file": "expansions/stages/top tower the lair/top tower the lair.swf",
-      "name": "Top Tower The Lair",
-      "file_pub": "DAT_CUSTOM_top_tower_the_lair.ssf",
-      "guid": "14ddc5dc-80f2-40ea-8f11-bcbbcff77aa3"
-    },
-    "Air_Armada": {
-      "file": "expansions/stages/Air Armada/Air Armada.swf",
-      "name": "Air Armada",
-      "file_pub": "DAT_CUSTOM_Air_Armada.ssf",
-      "guid": "7ed46b7f-60af-428a-9931-fb9d2905e1a1"
-    },
-    "Castle_Dedede": {
-      "file": "expansions/stages/Castle Dedede/Castle Dedede.swf",
-      "name": "Castle Dedede",
-      "file_pub": "DAT_CUSTOM_Castle_Dedede.ssf",
-      "guid": "76768466-9a3f-41b9-bc59-6bb6133edc47"
-    },
-    "drmarioremix": {
-      "file": "expansions/stages/drmarioremix/drmarioremix.swf",
-      "name": "Dr. Mario Remix",
-      "file_pub": "DAT_CUSTOM_drmarioremix.ssf",
-      "guid": "b45ad884-d3b8-45fb-ab76-7e2712662493"
-    },
-    "The_New___Improved_Freddy_Fazbear_s_Pizza": {
-      "file": "expansions/stages/The New & Improved#Freddy Fazbear's Pizza/The New & Improved#Freddy Fazbear's Pizza.swf",
-      "name": "The New & Improved#Freddy Fazbear's Pizza",
-      "file_pub": "DAT_CUSTOM_The_New___Improved_Freddy_Fazbear_s_Pizza.ssf",
-      "guid": "3b20d073-1fe3-4fe6-a722-4e7798126f51"
-    },
-    "Playstation_5": {
-      "file": "expansions/stages/Playstation 5/Playstation 5.swf",
-      "name": "Playstation 5",
-      "file_pub": "DAT_CUSTOM_Playstation_5.ssf",
-      "guid": "07c3d2e4-8ab9-4a56-b484-74643a52aa4e"
-    },
-    "The_Time_Twister": {
-      "file": "expansions/stages/The Time Twister/The Time Twister.swf",
-      "name": "The Time Twister",
-      "file_pub": "DAT_CUSTOM_The_Time_Twister.ssf",
-      "guid": "398d1435-3045-4678-ad4c-5de8cc76647e"
+    "Chillin_Ville": {
+      "file": "expansions/stages/Chillin Ville/Chillin Ville.swf",
+      "name": "Chillin Ville",
+      "file_pub": "DAT_CUSTOM_Chillin_Ville.ssf",
+      "guid": "90edc2e9-591c-4873-ba4b-31d889b3fe54"
     },
     "Alter_Bell_Town": {
       "file": "expansions/stages/Alter Bell Town/Alter Bell Town.swf",
       "name": "Alter Bell Town",
       "file_pub": "DAT_CUSTOM_Alter_Bell_Town.ssf",
-      "guid": "c3849626-929a-4d18-b91e-5dd4d596fe5e"
+      "guid": "b1cef109-9dc6-4130-9835-9c99f52b7620"
     },
-    "Grand_Tower": {
-      "file": "expansions/stages/Grand Tower/Grand Tower.swf",
-      "name": "Grand Tower",
-      "file_pub": "DAT_CUSTOM_Grand_Tower.ssf",
-      "guid": "d5818698-6f27-49e2-9307-5d66a18e2d61"
+    "Basketball_Court": {
+      "file": "expansions/stages/Basketball Court/Basketball Court.swf",
+      "name": "Basketball Court",
+      "file_pub": "DAT_CUSTOM_Basketball_Court.ssf",
+      "guid": "9081ecfe-cfc3-429d-a8f2-5991c1e983b4"
     },
-    "Nowhere": {
-      "file": "expansions/stages/Nowhere/Nowhere.swf",
-      "name": "Nowhere",
-      "file_pub": "DAT_CUSTOM_Nowhere.ssf",
-      "guid": "959549d0-19f9-4231-a96f-72ff65755f35"
+    "Betty_Lake": {
+      "file": "expansions/stages/Betty Lake/Betty Lake.swf",
+      "name": "Betty Lake",
+      "file_pub": "DAT_CUSTOM_Betty_Lake.ssf",
+      "guid": "ba8728f6-8be9-4bf5-9291-4b8bd645fedb"
+    },
+    "Bramble_Blast": {
+      "file": "expansions/stages/Bramble Blast/Bramble Blast.swf",
+      "name": "Bramble Blast",
+      "file_pub": "DAT_CUSTOM_Bramble_Blast.ssf",
+      "guid": "09f4c9b6-0a0a-43f2-b037-eaa4ed6f3ee6"
+    },
+    "Championship_II": {
+      "file": "expansions/stages/Championship II/Championship II.swf",
+      "name": "Championship II",
+      "file_pub": "DAT_CUSTOM_Championship_II.ssf",
+      "guid": "f5ceb442-dc1b-49bd-8230-fa5363261437"
+    },
+    "Cherry_Grove___Birch_Forest___LEGO_Minecraft": {
+      "file": "expansions/stages/Cherry Grove & Birch Forest - LEGO Minecraft/Cherry Grove & Birch Forest - LEGO Minecraft.swf",
+      "name": "Cherry Grove & Birch Forest - LEGO Minecraft",
+      "file_pub": "DAT_CUSTOM_Cherry_Grove___Birch_Forest___LEGO_Minecraft.ssf",
+      "guid": "af89df04-f6cb-49bb-8848-e1067745b68e"
+    },
+    "Cold_Place": {
+      "file": "expansions/stages/Cold Place/Cold Place.swf",
+      "name": "Cold Place",
+      "file_pub": "DAT_CUSTOM_Cold_Place.ssf",
+      "guid": "324eaac6-fb00-4ca9-9cc1-7c62c7dfd2e4"
+    },
+    "Connect_4": {
+      "file": "expansions/stages/Connect 4/Connect 4.swf",
+      "name": "Connect 4",
+      "file_pub": "DAT_CUSTOM_Connect_4.ssf",
+      "guid": "e29079b4-5c89-447e-a9dd-413c8bf4f4b1"
+    },
+    "Extraction_Point": {
+      "file": "expansions/stages/Extraction Point/Extraction Point.swf",
+      "name": "Extraction Point",
+      "file_pub": "DAT_CUSTOM_Extraction_Point.ssf",
+      "guid": "5da6f416-9989-4d39-ae9a-c557e6c7cbcc"
+    },
+    "Falcon_s_Realm_EX": {
+      "file": "expansions/stages/Falcon's Realm EX/Falcon's Realm EX.swf",
+      "name": "Falcon's Realm EX",
+      "file_pub": "DAT_CUSTOM_Falcon_s_Realm_EX.ssf",
+      "guid": "3a52fde3-d35c-4b24-97b5-4669a0cdf840"
+    },
+    "Fantasy_Night_Scroll": {
+      "file": "expansions/stages/Fantasy Night Scroll/Fantasy Night Scroll.swf",
+      "name": "Fantasy Night Scroll",
+      "file_pub": "DAT_CUSTOM_Fantasy_Night_Scroll.ssf",
+      "guid": "ee4b98ae-add7-4daa-8438-1bacd5e66d1f"
+    },
+    "FFX_Dreams_End": {
+      "file": "expansions/stages/FFX Dreams End/FFX Dreams End.swf",
+      "name": "FFX Dreams End",
+      "file_pub": "DAT_CUSTOM_FFX_Dreams_End.ssf",
+      "guid": "f49dcbf0-8633-42a0-88e7-63e7ab318ccf"
     },
     "Ganondorf_s_Tower": {
       "file": "expansions/stages/Ganondorf's Tower/Ganondorf's Tower.swf",
       "name": "Ganondorf's Tower",
       "file_pub": "DAT_CUSTOM_Ganondorf_s_Tower.ssf",
-      "guid": "50c1240e-77cd-4e78-968b-388f6a4d4464"
+      "guid": "ace559a4-e08c-45be-9f1d-3be685cc3fbd"
     },
-    "Sierpinski_2": {
-      "file": "expansions/stages/Sierpinski^2/Sierpinski^2.swf",
-      "name": "Sierpinski^2",
-      "file_pub": "DAT_CUSTOM_Sierpinski_2.ssf",
-      "guid": "6c99c004-a692-4df0-95b1-113721fbfbb0"
+    "Gerudo_Desert___The_Legend_of_Zelda_Breath_of_the_WildTears_of_the_Kingdom": {
+      "file": "expansions/stages/Gerudo Desert - The Legend of Zelda Breath of the WildTears of the Kingdom/Gerudo Desert - The Legend of Zelda Breath of the WildTears of the Kingdom.swf",
+      "name": "Gerudo Desert - The Legend of Zelda: Breath of the Wild/Tears of the Kingdom",
+      "file_pub": "DAT_CUSTOM_Gerudo_Desert___The_Legend_of_Zelda_Breath_of_the_WildTears_of_the_Kingdom.ssf",
+      "guid": "44ace6b7-9a34-4c47-bbe5-cdb52b340f91"
     },
-    "Tower_of_Heaven": {
-      "file": "expansions/stages/Tower of Heaven/Tower of Heaven.swf",
-      "name": "Tower of Heaven",
-      "file_pub": "DAT_CUSTOM_Tower_of_Heaven.ssf",
-      "guid": "e66adaaa-3cb4-4c59-b516-44ee40993a80"
+    "Grand_Tower": {
+      "file": "expansions/stages/Grand Tower/Grand Tower.swf",
+      "name": "Grand Tower",
+      "file_pub": "DAT_CUSTOM_Grand_Tower.ssf",
+      "guid": "ab5304b4-e9a5-4a71-8d45-f688b01dc68c"
     },
-    "Sky_Tower": {
-      "file": "expansions/stages/Sky Tower/Sky Tower.swf",
-      "name": "Sky Tower",
-      "file_pub": "DAT_CUSTOM_Sky_Tower.ssf",
-      "guid": "aff89741-bbbd-4b15-a410-4497958fb461"
+    "Green_Hill_Zone___Sonic_the_Hedgehog": {
+      "file": "expansions/stages/Green Hill Zone - Sonic the Hedgehog/Green Hill Zone - Sonic the Hedgehog.swf",
+      "name": "Green Hill Zone - Sonic the Hedgehog",
+      "file_pub": "DAT_CUSTOM_Green_Hill_Zone___Sonic_the_Hedgehog.ssf",
+      "guid": "e268ff81-98a0-412f-8743-b7f2ffc5aab6"
     },
-    "Raspberry_Heaven": {
-      "file": "expansions/stages/Raspberry Heaven/Raspberry Heaven.swf",
-      "name": "Raspberry Heaven",
-      "file_pub": "DAT_CUSTOM_Raspberry_Heaven.ssf",
-      "guid": "1a040a5e-4502-4d98-90be-def69deb6e4b"
+    "Gym_Leader_Castle": {
+      "file": "expansions/stages/Gym Leader Castle/Gym Leader Castle.swf",
+      "name": "Gym Leader Castle",
+      "file_pub": "DAT_CUSTOM_Gym_Leader_Castle.ssf",
+      "guid": "ac4529ab-2cdb-4023-bc5b-c596315fae96"
+    },
+    "Harbourtown": {
+      "file": "expansions/stages/Harbourtown/Harbourtown.swf",
+      "name": "Harbourtown",
+      "file_pub": "DAT_CUSTOM_Harbourtown.ssf",
+      "guid": "67905fbe-47f3-4c47-9b6f-08b3e4d10300"
+    },
+    "Heavens_Arena": {
+      "file": "expansions/stages/Heavens Arena/Heavens Arena.swf",
+      "name": "Heavens Arena",
+      "file_pub": "DAT_CUSTOM_Heavens_Arena.ssf",
+      "guid": "8b8c5918-bbe2-4cc1-8866-9a37f2aa0c65"
+    },
+    "iHop__FGC_Edition_": {
+      "file": "expansions/stages/iHop (FGC Edition)/iHop (FGC Edition).swf",
+      "name": "iHop (FGC Edition)",
+      "file_pub": "DAT_CUSTOM_iHop__FGC_Edition_.ssf",
+      "guid": "12963643-58d5-4b84-a02a-f55fdc8265a2"
+    },
+    "King_Golem_s_Chamber": {
+      "file": "expansions/stages/King Golem’s Chamber/King Golem’s Chamber.swf",
+      "name": "King Golem’s Chamber",
+      "file_pub": "DAT_CUSTOM_King_Golem_s_Chamber.ssf",
+      "guid": "eb438199-ab69-4f10-b074-64bf9d69e416"
+    },
+    "Kumikyoku": {
+      "file": "expansions/stages/Kumikyoku/Kumikyoku.swf",
+      "name": "Kumikyoku",
+      "file_pub": "DAT_CUSTOM_Kumikyoku.ssf",
+      "guid": "23211b24-11bc-46fe-ae6f-744177ff6718"
+    },
+    "Lakeside_Glade": {
+      "file": "expansions/stages/Lakeside Glade/Lakeside Glade.swf",
+      "name": "Lakeside Glade",
+      "file_pub": "DAT_CUSTOM_Lakeside_Glade.ssf",
+      "guid": "b2cef212-ee18-4549-a7a1-dd5b947968a1"
+    },
+    "LEGO_Wii": {
+      "file": "expansions/stages/LEGO Wii/LEGO Wii.swf",
+      "name": "LEGO Wii",
+      "file_pub": "DAT_CUSTOM_LEGO_Wii.ssf",
+      "guid": "cda74a44-ccbf-4a51-93db-5b0b7dcb347a"
+    },
+    "Lightning_Battle__Chapter_14____LEGO_Kid_Icarus_Uprising": {
+      "file": "expansions/stages/Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising/Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising.swf",
+      "name": "Lightning Battle (Chapter 14) - LEGO Kid Icarus Uprising",
+      "file_pub": "DAT_CUSTOM_Lightning_Battle__Chapter_14____LEGO_Kid_Icarus_Uprising.ssf",
+      "guid": "6e7a31ac-09d2-46f7-8d52-c68f8f60e35c"
+    },
+    "Mesagoza": {
+      "file": "expansions/stages/Mesagoza/Mesagoza.swf",
+      "name": "Mesagoza",
+      "file_pub": "DAT_CUSTOM_Mesagoza.ssf",
+      "guid": "c169fcf9-2309-4d68-a105-878eb42fab0a"
+    },
+    "Mirror_World_Hub": {
+      "file": "expansions/stages/Mirror World Hub/Mirror World Hub.swf",
+      "name": "Mirror World Hub",
+      "file_pub": "DAT_CUSTOM_Mirror_World_Hub.ssf",
+      "guid": "e6b37b7a-5f50-48a1-8c85-f254acf1ceda"
+    },
+    "Mushroom_Kingdom___Super_Mario_Bros": {
+      "file": "expansions/stages/Mushroom Kingdom - Super Mario Bros/Mushroom Kingdom - Super Mario Bros.swf",
+      "name": "Mushroom Kingdom - Super Mario Bros.",
+      "file_pub": "DAT_CUSTOM_Mushroom_Kingdom___Super_Mario_Bros.ssf",
+      "guid": "2910b798-cb0c-4c89-98b7-cfb737fafb9b"
+    },
+    "Night_of_Fate": {
+      "file": "expansions/stages/Night of Fate/Night of Fate.swf",
+      "name": "Night of Fate",
+      "file_pub": "DAT_CUSTOM_Night_of_Fate.ssf",
+      "guid": "51e81a3f-a915-4a18-a2a1-308cb8042f13"
+    },
+    "Nowhere": {
+      "file": "expansions/stages/Nowhere/Nowhere.swf",
+      "name": "Nowhere",
+      "file_pub": "DAT_CUSTOM_Nowhere.ssf",
+      "guid": "4fc5af38-00bd-4f69-bfaf-da8d99078102"
+    },
+    "NYC_Sewer_System": {
+      "file": "expansions/stages/NYC Sewer System/NYC Sewer System.swf",
+      "name": "NYC Sewer System",
+      "file_pub": "DAT_CUSTOM_NYC_Sewer_System.ssf",
+      "guid": "4e01bc13-b41e-4972-8caf-bd8b651ebfe3"
+    },
+    "Pyramid_Cave": {
+      "file": "expansions/stages/Pyramid Cave/Pyramid Cave.swf",
+      "name": "Pyramid Cave",
+      "file_pub": "DAT_CUSTOM_Pyramid_Cave.ssf",
+      "guid": "cff0e5f2-42b2-4df7-b7e5-3a377a347b38"
+    },
+    "Broly_Stage": {
+      "file": "expansions/stages/Broly Stage/Broly Stage.swf",
+      "name": "Broly Stage",
+      "file_pub": "DAT_CUSTOM_Broly_Stage.ssf",
+      "guid": "c27d0862-0a84-4add-8ecd-a45013b12c6b"
+    },
+    "DAT70_ssf": {
+      "file": "expansions/stages/DAT70.ssf/DAT70.ssf.swf",
+      "name": "The Final Room",
+      "file_pub": "DAT_CUSTOM_DAT70_ssf.ssf",
+      "guid": "fbd2f225-3881-471b-8a75-b96437cac6e3"
+    },
+    "Punch_Bowl___Donkey_Kong_Country_Tropical_Freeze": {
+      "file": "expansions/stages/Punch Bowl - Donkey Kong Country Tropical Freeze/Punch Bowl - Donkey Kong Country Tropical Freeze.swf",
+      "name": "Punch Bowl - Donkey Kong Country: Tropical Freeze",
+      "file_pub": "DAT_CUSTOM_Punch_Bowl___Donkey_Kong_Country_Tropical_Freeze.ssf",
+      "guid": "8cf45e55-ebf7-44f3-b6a1-8559cf1421ca"
+    },
+    "Battlefield__SSF2_V0_9a_": {
+      "file": "expansions/stages/Battlefield#(SSF2 V0.9a)/Battlefield#(SSF2 V0.9a).swf",
+      "name": "Battlefield#(SSF2 V0.9a)",
+      "file_pub": "DAT_CUSTOM_Battlefield__SSF2_V0_9a_.ssf",
+      "guid": "63049f93-54c3-4c83-b93c-7eebe520b1d7"
+    },
+    "Dessert_Labyrinth": {
+      "file": "expansions/stages/Dessert Labyrinth/Dessert Labyrinth.swf",
+      "name": "Dessert Labyrinth",
+      "file_pub": "DAT_CUSTOM_Dessert_Labyrinth.ssf",
+      "guid": "d3341808-7fc9-4798-9b79-56bf3c11af73"
+    },
+    "konohavillage2": {
+      "file": "expansions/stages/konohavillage2/konohavillage2.swf",
+      "name": "konohavillage",
+      "file_pub": "DAT_CUSTOM_konohavillage2.ssf",
+      "guid": "c7cd82d9-6b26-4d5a-be2f-6033c997b21f"
+    },
+    "chaosshrine2": {
+      "file": "expansions/stages/chaosshrine2/chaosshrine2.swf",
+      "name": "chaosshrine",
+      "file_pub": "DAT_CUSTOM_chaosshrine2.ssf",
+      "guid": "6244a9b1-ff84-4c83-bc96-7c2beb6d97ca"
     }
   },
   "stage_xp": {},
@@ -2448,7 +2267,6 @@
         "blackmage",
         "sora",
         "rayman",
-        "goku",
         "luffy",
         "naruto",
         "ichigo",
