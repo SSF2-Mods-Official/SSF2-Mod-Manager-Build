@@ -11,6 +11,7 @@
 - [Quick-Launch & Match Presets (Configure)](#quick-launch--match-presets-configure)
 - [Music, Intros & Personalization](#music-intros--personalization)
 - [Make Mods (Built-In Creation Toolkit)](#make-mods-built-in-creation-toolkit)
+- [Engine Mods (How They Work & How to Make One)](#engine-mods-how-they-work--how-to-make-one)
 - [Setup, Updates & Power-User Extras](#setup-updates--power-user-extras)
 
 ---
@@ -78,6 +79,38 @@
   - **Pressor:** Compress and decompress between `.swf` and `.ssf`, plus a Settings toggle to keep your `data/` folder compressed as `.ssf`.
   - **Game Debug Console & VS Code Setup:** Stream `SSF2API.print` and uncaught errors live in Mod Manager, with optional guided VS Code + ActionScript / SSF2 Stream extension setup.
   - **Built-In Modding Wiki:** Step-by-step guides accessible right from **Make Mods**.
+
+---
+
+## Engine Mods (How They Work & How to Make One)
+
+### How Engine Mods Work
+
+SSF2 Shell includes **ModHost**, a built-in runtime that discovers and loads drop-in ActionScript 3 (`mod.swf`) mods from `SSF2 Shell/expansions/mods/<mod_id>/` at boot — without overwriting the core `engine2.swf`. This is the same modular system that powers SSF2 Shell's built-in features (like Palette Maker, My Jukebox, Menu Editor, and Controller Rumble).
+
+Instead of replacing whole game files, engine mods plug into the game through three extension mechanisms ("doors"):
+
+- **Hooks (`host.addHook`):** Subscribe to game lifecycle and combat events such as `MATCH_START`, `BEFORE_APPLY_DAMAGE`, `BEFORE_KO`, `MENU_SHOW`, `RUMBLE`, and `CAMERA_UPDATE`.
+- **Patches (`host.patch`):** Override specific engine functions such as `calcKnockback`, `calcHitStun`, `calcDamageRatio`, `playMusic`, and palette/costume callbacks.
+- **Class Replacements & Extras (`host.replaceClass`, `host.addKeyListener`, `host.emit`):** Swap engine classes by reference, intercept keyboard input (returning `true` consumes the key), and register custom rows in the in-game **F1 Mod Menu** using `host.emit("mod_menu.register", ...)`.
+
+Each mod runs inside its own child `ApplicationDomain` so its classes and statics stay isolated from other mods, and it can be toggled on or off in **Manage Mods** (stored in `info.json` as `"enabled"`) or live-reloaded without modifying base game files.
+
+> **Direct `engine2` editing:** If you want to inspect the core engine source or make changes that no hook/patch exposes, open **Make Mods → Convert a SSF2 file to FLA**, pick the `engine` folder → `engine2.swf`, and decompile it into `SSF2 Shell/expansions/decompiled/engine2/` (along with its linked extern libraries). You can then select `engine2` in **Make Mods → Compile a mod folder** to rebuild `SSF2 Shell/data/engine/engine2.swf`.
+
+### How to Make an Engine Mod
+
+1. **Copy the starter template:** Duplicate `SSF2 Shell/expansions/mods/_template/` to `SSF2 Shell/expansions/mods/<your_mod_id>/`. Remove the leading `_` — folders starting with `_` are skipped by the game.
+2. **Edit `mod.json` and `info.json`:**
+   - `mod.json` configures ModHost: `id`, `name`, `description`, `version`, `lifetime` (`"boot"`, `"match"`, or `"both"`), `entryClass`, and `enabledByDefault`.
+   - `info.json` configures **Manage Mods**: `name`, `creator`, `type` (`"Mod"`), `description`, and `enabled`.
+3. **Write your ActionScript 3 entry class in `src/`:** Start from `src/ExampleMod.as` (keeping `entryClass` in `mod.json` and `mainClass` in `asconfig.json` in sync).
+   - Register your hooks, patches, and key listeners in `onBoot(host:*)` (and optionally implement `onMatchInit(stageData:*)` / `onMatchDeinit()` for match-scoped logic).
+   - Unregister everything in `onBootEnd()` so disabling or live-reloading your mod leaves no leftover listeners.
+   - Resolve engine classes at runtime with `getDefinitionByName("com.mcleodgaming.ssf2...")` instead of bundling the engine into your SWF.
+4. **Compile to `mod.swf`:** Open **Make Mods → Compile a mod folder**. Any folder under `expansions/mods/` containing both `src/` and `asconfig.json` appears automatically. Pick your mod and click **Compile** to build `mod.swf` with Mod Manager's bundled Next2Flash / Flex-AIR toolchain. *(If your `asconfig.json` references engine externs, decompile `engine2.swf` once first via **Convert a SSF2 file to FLA**.)*
+5. **Enable and test:** Turn your mod on in **Manage Mods**, launch SSF2 Shell, and watch `trace()` / `SSF2API.print` messages and errors in Mod Manager's **Game Debug Console** (or `game.log`).
+6. **Package and share:** Use **Make Mods → Edit mod info** and **Package a mod to share** to export a `.ssfe` or `.zip`. Players only need `mod.json`, `info.json`, `mod.swf`, and any extra assets your mod loads.
 
 ---
 
