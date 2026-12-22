@@ -192,6 +192,13 @@
       "file_pub": "DAT64.ssf"
     },
     "empty3": {},
+    "goku": {
+      "file": "goku.swf",
+      "name": "Goku",
+      "guid": "5652e175-9647-4342-a726-105cb4fab89a",
+      "seriesIcon": "DragonBallsign",
+      "file_pub": "DAT278.ssf"
+    },
     "gameandwatch": {
       "file": "gameandwatch.swf",
       "name": "Mr. Game & Watch",
@@ -572,7 +579,7 @@
     "locked2": {},
     "pokemoncolosseum": {
       "file": "pokemoncolosseum.swf",
-      "name": "Pokémon Colosseum",
+      "name": "Pok\u00e9mon Colosseum",
       "guid": "52372260-aa56-4f81-91d1-9125503d30b5",
       "file_pub": "DAT204.ssf"
     },
@@ -1112,8 +1119,8 @@
       "guid": "12963643-58d5-4b84-a02a-f55fdc8265a2"
     },
     "King_Golem_s_Chamber": {
-      "file": "expansions/stages/King Golem’s Chamber/King Golem’s Chamber.swf",
-      "name": "King Golem’s Chamber",
+      "file": "expansions/stages/King Golem\u2019s Chamber/King Golem\u2019s Chamber.swf",
+      "name": "King Golem\u2019s Chamber",
       "file_pub": "DAT_CUSTOM_King_Golem_s_Chamber.ssf",
       "guid": "eb438199-ab69-4f10-b074-64bf9d69e416"
     },

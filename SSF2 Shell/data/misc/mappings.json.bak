@@ -1215,13 +1215,13 @@
     },
     "konohavillage2": {
       "file": "expansions/stages/konohavillage2/konohavillage2.swf",
-      "name": "konohavillage",
+      "name": "Emerald Hill Zone",
       "file_pub": "DAT_CUSTOM_konohavillage2.ssf",
       "guid": "c7cd82d9-6b26-4d5a-be2f-6033c997b21f"
     },
     "chaosshrine2": {
       "file": "expansions/stages/chaosshrine2/chaosshrine2.swf",
-      "name": "chaosshrine",
+      "name": "Starlight Zone",
       "file_pub": "DAT_CUSTOM_chaosshrine2.ssf",
       "guid": "6244a9b1-ff84-4c83-bc96-7c2beb6d97ca"
     }
