@@ -8,6 +8,11 @@ SSF2 Shell/expansions/intros/*
 !SSF2 Shell/expansions/intros/*.flv
 !SSF2 Shell/expansions/intros/*.mp4
 !SSF2 Shell/expansions/intros/info.json
+!SSF2 Shell/expansions/character/
+SSF2 Shell/expansions/character/*
+!SSF2 Shell/expansions/character/sandbag Command Bag/
+!SSF2 Shell/expansions/character/sandbag Milk Bag/
+!SSF2 Shell/expansions/character/sandbag Perhaps Sandbag/
 # Files Check for Updates set aside because the update replaced them.
 runtime/update-backup/
 Peptide/

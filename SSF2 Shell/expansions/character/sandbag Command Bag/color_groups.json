@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "body",
+      "name": "Body",
+      "basePrim": 2171184,
+      "defTarget": 2171184,
+      "members": [
+        2368548,
+        2171184,
+        1842204,
+        1775910,
+        1184274,
+        1052440,
+        65793,
+        10,
+        0,
+        2960947
+      ]
+    },
+    {
+      "id": "visor_normal",
+      "name": "Visor (Normal)",
+      "basePrim": 15790335,
+      "defTarget": 15790335,
+      "members": [
+        16777215,
+        16250879,
+        15790335,
+        14934510,
+        13487317,
+        9736602
+      ]
+    },
+    {
+      "id": "visor_blink",
+      "name": "Visor (Blink / Off)",
+      "basePrim": 3289898,
+      "defTarget": 3289898,
+      "members": [
+        13948368,
+        11382193,
+        9934489,
+        8158588,
+        5527114,
+        4343358,
+        4012858,
+        3289898,
+        3159086,
+        2434589,
+        2237472,
+        1842705,
+        986880
+      ]
+    },
+    {
+      "id": "visor_green",
+      "name": "Visor (Hurt / Wink)",
+      "basePrim": 13496495,
+      "defTarget": 13496495,
+      "members": [
+        16120815,
+        15398622,
+        15004883,
+        14479826,
+        13496495,
+        13104032,
+        12838311,
+        12252544,
+        12177303,
+        11065994,
+        10801747,
+        10545753,
+        9884966,
+        9039398,
+        9149041,
+        8561732,
+        8303206,
+        8170278
+      ]
+    },
+    {
+      "id": "visor_angry",
+      "name": "Visor (Angry)",
+      "basePrim": 16745075,
+      "defTarget": 16745075,
+      "members": [
+        16745075,
+        15221818,
+        11675170
+      ]
+    },
+    {
+      "id": "visor_blush",
+      "name": "Visor (Blush)",
+      "basePrim": 16766696,
+      "defTarget": 16766696,
+      "members": [
+        16766696,
+        15904460,
+        13403814
+      ]
+    },
+    {
+      "id": "visor_fs",
+      "name": "Visor (Final Smash)",
+      "basePrim": 15976554,
+      "defTarget": 15976554,
+      "members": [
+        15918539,
+        15976554,
+        15442432,
+        13529088,
+        10245120
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "commandbag_s_sprite0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_angry0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_blushed0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_dizzy0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_fs0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_blink0",
+      "always": true
+    },
+    {
+      "id": "commandbag_s_wink0",
+      "always": true
+    }
+  ]
+}

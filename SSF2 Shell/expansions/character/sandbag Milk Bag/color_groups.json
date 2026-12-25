@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "body",
+      "name": "Milk Body",
+      "basePrim": 15790335,
+      "defTarget": 15790335,
+      "members": [
+        15921910,
+        15790335,
+        15592956,
+        15395574,
+        15132910,
+        15131890,
+        15000303,
+        14934510,
+        14342886,
+        14277094,
+        14079202,
+        14013662,
+        13684696,
+        13487317,
+        12171459,
+        11250101,
+        9934240,
+        9736602,
+        7697021,
+        7236724,
+        6315625,
+        6251376,
+        6250340,
+        4407882,
+        3224377,
+        2960947
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "Eyes",
+      "basePrim": 657931,
+      "defTarget": 657931,
+      "members": [
+        657931,
+        1644828,
+        16777215
+      ]
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "basePrim": 16756644,
+      "defTarget": 16756644,
+      "members": [
+        16764101,
+        16756644,
+        16748930
+      ]
+    },
+    {
+      "id": "patch",
+      "name": "Bandage / Patch",
+      "basePrim": 4737096,
+      "defTarget": 4737096,
+      "members": [
+        15856113,
+        13882323,
+        10921638,
+        7566195,
+        6579300,
+        4737096,
+        3289650
+      ]
+    },
+    {
+      "id": "fs_eyes",
+      "name": "FS Glowing Eyes",
+      "basePrim": 16035081,
+      "defTarget": 16035081,
+      "members": [
+        16568696,
+        16035081,
+        14056970,
+        10969863
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "id": "milkbag_s_sprite1",
+      "always": true
+    },
+    {
+      "id": "milkbag_s_angry0",
+      "always": true
+    },
+    {
+      "id": "milkbag_s_blushed0",
+      "always": true
+    },
+    {
+      "id": "milkbag_s_fs0",
+      "always": true
+    },
+    {
+      "id": "milkbag_s_wpatch0",
+      "always": true
+    },
+    {
+      "id": "milkbag_s_blink4",
+      "always": true
+    }
+  ]
+}

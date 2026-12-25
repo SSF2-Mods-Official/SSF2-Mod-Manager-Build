@@ -1,0 +1,89 @@
+{
+  "costumes": [
+    {
+      "base": true,
+      "hue": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    {
+      "team": "red",
+      "hue": 100,
+      "saturation": 16,
+      "redMultiplier": 1.75,
+      "redOffset": -10,
+      "greenMultiplier": 0.94,
+      "greenOffset": -10
+    },
+    {
+      "team": "blue",
+      "hue": 0,
+      "saturation": 20,
+      "redOffset": 10,
+      "greenMultiplier": 1.05,
+      "blueMultiplier": 2.1,
+      "blueOffset": 26
+    },
+    {
+      "team": "green",
+      "hue": -133,
+      "saturation": 65,
+      "contrast": -2,
+      "redMultiplier": 1.1,
+      "redOffset": 7,
+      "greenMultiplier": 1.2,
+      "greenOffset": 11,
+      "blueMultiplier": 3.4,
+      "blueOffset": 5
+    },
+    {
+      "hue": 0,
+      "saturation": -100,
+      "brightness": 48,
+      "contrast": 44
+    },
+    {
+      "hue": 107,
+      "saturation": -20,
+      "redOffset": 5,
+      "greenMultiplier": 1.03,
+      "greenOffset": 4,
+      "blueMultiplier": 1.02,
+      "blueOffset": -6
+    },
+    {
+      "hue": 59,
+      "saturation": -50,
+      "redMultiplier": 1.02,
+      "redOffset": 27,
+      "blueOffset": 30
+    },
+    {
+      "hue": -133,
+      "saturation": 65,
+      "contrast": -2,
+      "redMultiplier": 1.1,
+      "redOffset": 7,
+      "greenMultiplier": 1.2,
+      "greenOffset": 11,
+      "blueMultiplier": 3.4,
+      "blueOffset": 5
+    },
+    {
+      "hue": 0,
+      "saturation": 20,
+      "redOffset": 10,
+      "greenMultiplier": 1.05,
+      "blueMultiplier": 2.1,
+      "blueOffset": 26
+    },
+    {
+      "hue": 100,
+      "saturation": 16,
+      "redMultiplier": 1.75,
+      "redOffset": -10,
+      "greenMultiplier": 0.94,
+      "greenOffset": -10
+    }
+  ]
+}

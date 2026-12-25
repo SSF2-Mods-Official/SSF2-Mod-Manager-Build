@@ -1,0 +1,106 @@
+{
+  "costumes": [
+    {
+      "base": true,
+      "hue": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    {
+      "team": "red",
+      "hue": 180,
+      "saturation": 100,
+      "redMultiplier": 0.83,
+      "greenMultiplier": 0.85,
+      "greenOffset": -180,
+      "blueMultiplier": 0.85,
+      "blueOffset": -120
+    },
+    {
+      "team": "blue",
+      "hue": -65,
+      "saturation": 95,
+      "redMultiplier": 0.8,
+      "redOffset": -10,
+      "greenMultiplier": 0.82,
+      "greenOffset": -10,
+      "blueMultiplier": 0.84,
+      "blueOffset": 15
+    },
+    {
+      "team": "green",
+      "hue": -112,
+      "saturation": 100,
+      "contrast": -8,
+      "redOffset": -51,
+      "blueOffset": -68
+    },
+    {
+      "hue": 0,
+      "saturation": -100,
+      "redMultiplier": -0.75,
+      "redOffset": 184,
+      "greenMultiplier": -0.75,
+      "greenOffset": 184,
+      "blueMultiplier": -0.75,
+      "blueOffset": 180
+    },
+    {
+      "hue": 180,
+      "saturation": 100,
+      "redMultiplier": 0.83,
+      "greenMultiplier": 0.85,
+      "greenOffset": -180,
+      "blueMultiplier": 0.85,
+      "blueOffset": -120
+    },
+    {
+      "hue": 28,
+      "saturation": 27,
+      "redMultiplier": 0.7,
+      "redOffset": -17,
+      "greenMultiplier": 0.65,
+      "greenOffset": -24,
+      "blueMultiplier": 0.43,
+      "blueOffset": -20
+    },
+    {
+      "hue": -154,
+      "saturation": 100,
+      "brightness": -100,
+      "contrast": 42,
+      "redMultiplier": 0.95,
+      "redOffset": 20,
+      "greenMultiplier": 0.95,
+      "greenOffset": 20,
+      "blueMultiplier": 0.95,
+      "blueOffset": 30
+    },
+    {
+      "hue": 0,
+      "saturation": 10,
+      "redMultiplier": 1.1,
+      "redOffset": 14,
+      "greenMultiplier": 0.68,
+      "greenOffset": 6,
+      "blueMultiplier": 1.07,
+      "blueOffset": 14
+    },
+    {
+      "hue": 0,
+      "saturation": 0,
+      "brightness": 0,
+      "contrast": -1,
+      "blueMultiplier": 0.47,
+      "blueOffset": -5
+    },
+    {
+      "hue": -65,
+      "saturation": 100,
+      "redMultiplier": 0.96,
+      "greenMultiplier": 0.88,
+      "blueMultiplier": 0.85,
+      "blueOffset": 20
+    }
+  ]
+}
