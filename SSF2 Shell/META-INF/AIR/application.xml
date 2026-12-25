@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<application xmlns="http://ns.adobe.com/air/application/29.0">
+<application xmlns="http://ns.adobe.com/air/application/32.0">
   <id>com.mcleodgaming.ssf2</id>
   <versionNumber>001.400.001</versionNumber>
   <filename>SSF2</filename>
@@ -20,7 +20,7 @@
     <width>982</width>
     <height>596</height>
   </initialWindow>
-  <architecture>32</architecture>
+  <architecture>64</architecture>
   <customUpdateUI>false</customUpdateUI>
   <allowBrowserInvocation>false</allowBrowserInvocation>
   <supportedProfiles>extendedDesktop</supportedProfiles>

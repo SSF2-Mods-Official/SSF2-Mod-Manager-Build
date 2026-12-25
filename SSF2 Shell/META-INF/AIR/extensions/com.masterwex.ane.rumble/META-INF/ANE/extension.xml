@@ -9,5 +9,12 @@
         <finalizer>FREExtensionFinalizer</finalizer>
       </applicationDeployment>
     </platform>
+    <platform name="Windows-x86-64">
+      <applicationDeployment>
+        <nativeLibrary>RumbleANE64.dll</nativeLibrary>
+        <initializer>FREExtensionInitializer</initializer>
+        <finalizer>FREExtensionFinalizer</finalizer>
+      </applicationDeployment>
+    </platform>
   </platforms>
 </extension>
