@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a bug or issue in the SSF2 Mod Manager Test Build
+description: Report a bug or issue in SSF2 Beta Mod Manager
 title: "[Bug]: "
 labels: ["bug"]
 body:
@@ -63,7 +63,7 @@ body:
     attributes:
       label: Pre-flight Checks
       options:
-        - label: I ran Check for Updates.exe (with Mod Manager closed) and am on the latest test build.
+        - label: I ran Check for Updates.exe (with Mod Manager closed) and am on the latest build.
           required: true
         - label: I checked existing issues to make sure this isn't a duplicate.
           required: false
@@ -71,4 +71,4 @@ body:
     id: logs
     attributes:
       label: Logs / Screenshots
-      description: Drag and drop screenshots here, or paste relevant lines from %AppData%\SSF2ModManager-Tester\debug.log.
+      description: Drag and drop screenshots here, or paste relevant lines from %AppData%\SSF2ModManager\ssf2mm-debug.log.

@@ -2,7 +2,12 @@
 temp/
 **/temp/
 Build/expansions/
-SSF2 Shell/expansions/
+SSF2 Shell/expansions/*
+!SSF2 Shell/expansions/intros/
+SSF2 Shell/expansions/intros/*
+!SSF2 Shell/expansions/intros/*.flv
+!SSF2 Shell/expansions/intros/*.mp4
+!SSF2 Shell/expansions/intros/info.json
 # Files Check for Updates set aside because the update replaced them.
 runtime/update-backup/
 Peptide/
