@@ -6,10 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        ### Before submitting — please reproduce in Debug Mode!
-        If the bug happens in-game, launch via **SSF2ModManager.exe** with **Debug Mode** enabled and attach/paste the log(s):
-        - **Mod Manager log:** `%AppData%\SSF2ModManager\debug.log`
-        - **In-game log:** `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`
+        ### Before submitting — please reproduce using the Debug button!
+        Open **SSF2ModManager.exe**, click the **Debug** button on the bottom-right of the main menu, reproduce the bug, and copy/paste the log from the Debug window (or attach `%AppData%\SSF2ModManager\debug.log` / `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`).
   - type: dropdown
     id: category
     attributes:

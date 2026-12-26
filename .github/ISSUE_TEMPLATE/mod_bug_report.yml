@@ -6,9 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        ### Before submitting — please reproduce in Debug Mode!
-        1. Close the game, open **SSF2ModManager.exe**, go to **Settings → Launch in Debug Mode** (or enable Debug Mode), and reproduce the bug.
-        2. Grab the log(s) so we can see the exact error:
+        ### Before submitting — please reproduce using the Debug button!
+        1. Open **SSF2ModManager.exe** and click the **Debug** button on the bottom-right of the main menu to launch with debug logging, then reproduce the bug.
+        2. Copy the log from the Debug window (or attach the log file):
            - **In-game log:** `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`
            - **Mod Manager log:** `%AppData%\SSF2ModManager\debug.log`
         3. Include a **direct download link** to the mod so we can test it directly.

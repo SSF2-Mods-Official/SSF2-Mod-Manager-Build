@@ -85,9 +85,7 @@ jobs:
               const logVal = (logMatch ? logMatch[1] : '').trim();
               if (!logVal || /^_?no response_?$/i.test(logVal) || /^(none|n\/a|na|-)$/i.test(logVal)) {
                 missing.push(
-                  '- **Debug Logs:** Please launch SSF2 in **Debug Mode** via Mod Manager, reproduce the issue, and attach or paste:\n' +
-                  '  - `%AppData%\\com.mcleodgaming.ssf2\\Local Store\\ssf2_debug.log`\n' +
-                  '  - `%AppData%\\SSF2ModManager\\debug.log`'
+                  '- **Debug Logs:** Please open **SSF2ModManager.exe**, click the **Debug** button on the bottom-right of the main menu, reproduce the issue, and paste the log from the Debug window (or attach `%AppData%\\com.mcleodgaming.ssf2\\Local Store\\ssf2_debug.log` / `%AppData%\\SSF2ModManager\\debug.log`).'
                 );
               }
 
