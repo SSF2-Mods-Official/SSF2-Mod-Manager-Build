@@ -1,0 +1,85 @@
+name: Discord Build Update Notification
+
+on:
+  push:
+    branches: [master]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send rich Discord embed
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const webhookUrl = process.env.DISCORD_WEBHOOK_URL;
+            if (!webhookUrl) {
+              console.log('DISCORD_WEBHOOK_URL secret is not set; skipping.');
+              return;
+            }
+
+            const commits = context.payload.commits || [];
+            if (commits.length === 0) {
+              console.log('No commits in push payload; skipping.');
+              return;
+            }
+
+            const head = context.payload.head_commit || commits[commits.length - 1];
+            const shortSha = (head.id || '').slice(0, 7);
+            const author = (head.author && (head.author.username || head.author.name)) || context.actor;
+            const compareUrl = context.payload.compare || head.url || `https://github.com/${context.repo.owner}/${context.repo.repo}/commits/master`;
+
+            // Build full, untruncated commit list (Discord allows up to 4096 chars in embed description)
+            const lines = commits.map(c => {
+              const sha = (c.id || '').slice(0, 7);
+              const msg = (c.message || '').trim();
+              return `[\`${sha}\`](${c.url}) ${msg}`;
+            });
+
+            let description = lines.join('\n\n');
+            description += '\n\n> **How to update:** Close Mod Manager and run **`Check for Updates.exe`**.';
+            if (description.length > 4000) {
+              description = description.slice(0, 3990) + '…';
+            }
+
+            const added = new Set();
+            const modified = new Set();
+            const removed = new Set();
+            for (const c of commits) {
+              for (const f of (c.added || [])) added.add(f);
+              for (const f of (c.modified || [])) modified.add(f);
+              for (const f of (c.removed || [])) removed.add(f);
+            }
+            const fileStats = [];
+            if (added.size) fileStats.push(`+${added.size} added`);
+            if (modified.size) fileStats.push(`~${modified.size} updated`);
+            if (removed.size) fileStats.push(`-${removed.size} removed`);
+
+            const embed = {
+              title: commits.length === 1
+                ? `SSF2 Beta Mod Manager Update (${shortSha})`
+                : `SSF2 Beta Mod Manager Update (${commits.length} changes · ${shortSha})`,
+              url: compareUrl,
+              description,
+              color: 0xE63946,
+              fields: fileStats.length ? [{ name: 'Files Changed', value: fileStats.join(' · '), inline: true }] : [],
+              footer: { text: `Pushed by ${author} · SSF2-Mod-Manager-Build` },
+              timestamp: new Date().toISOString()
+            };
+
+            const resp = await fetch(webhookUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                username: 'SSF2 Mod Manager Updates',
+                embeds: [embed]
+              })
+            });
+
+            if (!resp.ok) {
+              const txt = await resp.text();
+              throw new Error(`Discord webhook failed (${resp.status}): ${txt}`);
+            }
+            console.log(`Discord embed sent cleanly (${resp.status}).`);
