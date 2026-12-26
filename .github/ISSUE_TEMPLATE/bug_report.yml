@@ -1,8 +1,15 @@
-name: Bug Report
-description: Report a bug or issue in SSF2 Beta Mod Manager
+name: General Mod Manager / SSF2 Shell Bug
+description: Report a bug in Mod Manager or SSF2 Shell that is NOT tied to a specific mod.
 title: "[Bug]: "
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Before submitting — please reproduce in Debug Mode!
+        If the bug happens in-game, launch via **SSF2ModManager.exe** with **Debug Mode** enabled and attach/paste the log(s):
+        - **Mod Manager log:** `%AppData%\SSF2ModManager\debug.log`
+        - **In-game log:** `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`
   - type: dropdown
     id: category
     attributes:
@@ -12,16 +19,12 @@ body:
         - Launcher / UI / Settings
         - Download Mods / Queue / 1-Click
         - Check for Updates
-        - Stage Import / .ssf / .swf
-        - Rivals of Aether (RoA) Stage
-        - Rivals of Aether (RoA) Buddy
-        - SSB Crusade Stage
-        - Character Import / Cloning
         - CSS / Stage Select Editor
         - Custom Colors / Palette Maker
-        - Music / Audio / Playlists
+        - Music / Audio / Jukebox / Playlists
         - Menu Background / Visuals
-        - Controls / Profiles
+        - Match Recorder / Replays / GPU Mode
+        - Controls / Profiles / Rumble
         - Gameplay / In-Game Crash
         - Other
     validations:
@@ -34,12 +37,6 @@ body:
       placeholder: Describe what went wrong...
     validations:
       required: true
-  - type: input
-    id: mod_link
-    attributes:
-      label: Mod / Stage Link or File Name
-      description: GameBanana URL, Steam Workshop ID/URL, or file name (e.g., DAT70.ssf).
-      placeholder: "https://gamebanana.com/mods/... or file name"
   - type: textarea
     id: repro
     attributes:
@@ -58,6 +55,11 @@ body:
       description: What did you expect to happen, and what actually happened?
     validations:
       required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Debug Logs / Screenshots
+      description: Drag and drop screenshots or log files here (`%AppData%\SSF2ModManager\debug.log` and/or `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`).
   - type: checkboxes
     id: checks
     attributes:
@@ -67,8 +69,3 @@ body:
           required: true
         - label: I checked existing issues to make sure this isn't a duplicate.
           required: false
-  - type: textarea
-    id: logs
-    attributes:
-      label: Logs / Screenshots
-      description: Drag and drop screenshots here, or paste relevant lines from %AppData%\SSF2ModManager\ssf2mm-debug.log.

@@ -1,0 +1,111 @@
+name: Issue Spam Guard & Triage Helper
+
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for malware/ClickFix spam and missing mod-bug info
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const isComment = context.eventName === 'issue_comment';
+            const author = isComment ? context.payload.comment.user.login : context.payload.issue.user.login;
+            const authorAssoc = isComment ? context.payload.comment.author_association : context.payload.issue.author_association;
+            const body = (isComment ? context.payload.comment.body : context.payload.issue.body) || '';
+            const issueNumber = context.payload.issue.number;
+
+            // Never moderate repo owners/collaborators or GitHub bots.
+            const trusted = ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(authorAssoc) || author.endsWith('[bot]');
+
+            // 1. Instant ClickFix / infostealer PowerShell/shell spam guard
+            const malwarePatterns = [
+              /\biex\s*\(\s*(?:irm|iwr|invoke-restmethod|invoke-webrequest)\b/i,
+              /\binvoke-expression\b[\s\S]{0,120}\b(invoke-restmethod|invoke-webrequest|irm|iwr|downloadstring)\b/i,
+              /\b(?:irm|iwr|invoke-restmethod)\s*\(\s*["'][^"']*\{0\}[^"']*["']\s*-f\b/i,
+              /\bcurl\b[^|\n]{0,140}\|\s*(?:ba)?sh\b/i,
+              /\bpowershell(?:\.exe)?\b[^\n]{0,120}-(?:e|enc|encodedcommand)\s+[A-Za-z0-9+/=]{24,}/i,
+              /\bmshta\s+https?:\/\//i
+            ];
+
+            if (!trusted && malwarePatterns.some(rx => rx.test(body))) {
+              if (isComment) {
+                await github.rest.issues.deleteComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  comment_id: context.payload.comment.id
+                });
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  body: `⚠️ **Security Notice:** A comment from \`@${author}\` was automatically removed because it contained a suspicious remote-execution command (common GitHub malware spam). **Do not run any PowerShell/terminal commands from untrusted commenters.**`
+                });
+              } else {
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  state: 'closed',
+                  state_reason: 'not_planned'
+                });
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  body: `⚠️ Closed automatically: detected a suspicious remote-execution command in the issue body.`
+                });
+              }
+              return;
+            }
+
+            // 2. Friendly auto-nudge on newly opened issues missing a mod link or debug logs
+            if (!isComment && context.payload.action === 'opened' && !trusted) {
+              const labels = (context.payload.issue.labels || []).map(l => (l.name || '').toLowerCase());
+              const isModBug = labels.includes('mod-bug') || body.includes('### Mod Download Link');
+              const missing = [];
+
+              if (isModBug) {
+                const m = body.match(/### Mod Download Link[^\n]*\n+([^\n#]+)/i);
+                const linkVal = (m ? m[1] : '').trim();
+                if (!/https?:\/\/\S+/i.test(linkVal)) {
+                  missing.push('- **Mod Download Link:** Please reply with a direct URL (GameBanana, Google Drive, Steam Workshop, etc.) so we can download and reproduce the issue.');
+                }
+              }
+
+              const logMatch = body.match(/### Debug Logs \/ Screenshots[^\n]*\n+([\s\S]*?)(?:\n### |\s*$)/i);
+              const logVal = (logMatch ? logMatch[1] : '').trim();
+              if (!logVal || /^_?no response_?$/i.test(logVal) || /^(none|n\/a|na|-)$/i.test(logVal)) {
+                missing.push(
+                  '- **Debug Logs:** Please launch SSF2 in **Debug Mode** via Mod Manager, reproduce the issue, and attach or paste:\n' +
+                  '  - `%AppData%\\com.mcleodgaming.ssf2\\Local Store\\ssf2_debug.log`\n' +
+                  '  - `%AppData%\\SSF2ModManager\\debug.log`'
+                );
+              }
+
+              if (missing.length > 0) {
+                try {
+                  await github.rest.issues.addLabels({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: issueNumber,
+                    labels: ['needs-info']
+                  });
+                } catch (e) { /* label creation optional */ }
+
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issueNumber,
+                  body: `Thanks for reporting this! To help us reproduce and fix it quickly, could you reply with:\n\n${missing.join('\n')}`
+                });
+              }
+            }

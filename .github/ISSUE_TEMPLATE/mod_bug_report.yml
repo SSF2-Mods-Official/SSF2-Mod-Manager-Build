@@ -1,0 +1,68 @@
+name: Bug with a Specific Mod (Character / Stage / Pack / Music)
+description: Report an issue happening when importing or playing a specific mod, character, stage, or modpack.
+title: "[Mod Bug]: "
+labels: ["bug", "mod-bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Before submitting — please reproduce in Debug Mode!
+        1. Close the game, open **SSF2ModManager.exe**, go to **Settings → Launch in Debug Mode** (or enable Debug Mode), and reproduce the bug.
+        2. Grab the log(s) so we can see the exact error:
+           - **In-game log:** `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`
+           - **Mod Manager log:** `%AppData%\SSF2ModManager\debug.log`
+        3. Include a **direct download link** to the mod so we can test it directly.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Mod Type
+      options:
+        - Character Import / Gameplay
+        - Stage Import (.ssf / .swf)
+        - Rivals of Aether (RoA) Stage
+        - Rivals of Aether (RoA) Buddy
+        - SSB Crusade Stage
+        - Full Modpack (Sandbox / FMC / Project PS / etc.)
+        - Music / Audio / Voices Plus
+        - Custom Colors / Palette Maker
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: mod_link
+    attributes:
+      label: Mod Download Link (Required)
+      description: Direct link to the mod (GameBanana URL, Google Drive, Steam Workshop, Archive link, etc.) so we can reproduce it.
+      placeholder: "https://gamebanana.com/mods/..."
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and how to reproduce it.
+      placeholder: |
+        1. Downloaded/imported the mod linked above
+        2. Launched SSF2 in Debug Mode
+        3. Selected ... and ... happened
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Debug Logs / Screenshots (Required)
+      description: Paste the relevant error lines (or drag-and-drop `ssf2_debug.log` / `debug.log` or screenshots here).
+      placeholder: Paste log output or attach log file / screenshot...
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight Checks
+      options:
+        - label: I ran Check for Updates.exe (with Mod Manager closed) and am on the latest build.
+          required: true
+        - label: I reproduced this in Debug Mode and included the log(s) and mod download link above.
+          required: true
+        - label: I checked existing issues to make sure this isn't a duplicate.
+          required: false
