@@ -1,5 +1,8 @@
 # SSF2 Beta Mod Manager
 
+> [!IMPORTANT]
+> **Found a bug or mod issue?** Report it on [GitHub Issues](https://github.com/SSF2-Mods-Official/SSF2-Mod-Manager-Build/issues) — include the mod link and logs from the **Debug** button on the main menu so we can fix it fast.
+
 Plug-and-play Windows build of **SSF2 Beta Mod Manager v1.0** with **SSF2 Shell** bundled — ready to extract and play.
 
 > **Upgrading from a pre-1.0 build?** Delete your old folder completely and download a fresh copy from [Releases](https://github.com/SSF2-Mods-Official/SSF2-Mod-Manager-Build/releases/latest) so everything starts clean.
