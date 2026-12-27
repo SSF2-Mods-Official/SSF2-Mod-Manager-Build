@@ -56,14 +56,19 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Debug Logs / Screenshots
-      description: Drag and drop screenshots or log files here (`%AppData%\SSF2ModManager\debug.log` and/or `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log`).
+      label: Debug Logs / Screenshots (Required)
+      description: Paste the log from the Debug window (or drag and drop screenshots / `%AppData%\SSF2ModManager\debug.log` / `%AppData%\com.mcleodgaming.ssf2\Local Store\ssf2_debug.log` here).
+      placeholder: Paste log output or attach log file / screenshot...
+    validations:
+      required: true
   - type: checkboxes
     id: checks
     attributes:
       label: Pre-flight Checks
       options:
         - label: I ran Check for Updates.exe (with Mod Manager closed) and am on the latest build.
+          required: true
+        - label: I reproduced this using the Debug button on the main menu and included the log(s) or screenshot above.
           required: true
         - label: I checked existing issues to make sure this isn't a duplicate.
           required: false
