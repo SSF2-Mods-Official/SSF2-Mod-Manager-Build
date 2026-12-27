@@ -38,12 +38,6 @@ jobs:
               return `[\`${sha}\`](${c.url}) ${msg}`;
             });
 
-            let description = lines.join('\n\n');
-            description += '\n\n> **How to update:** Close Mod Manager and run **`Check for Updates.exe`**.';
-            if (description.length > 4000) {
-              description = description.slice(0, 3990) + '…';
-            }
-
             const added = new Set();
             const modified = new Set();
             const removed = new Set();
@@ -52,18 +46,39 @@ jobs:
               for (const f of (c.modified || [])) modified.add(f);
               for (const f of (c.removed || [])) removed.add(f);
             }
+            const allFiles = [...added, ...modified, ...removed];
+            const isRepoMeta = (f) =>
+              f.startsWith('.github/') ||
+              f.toLowerCase().endsWith('.md') ||
+              f.toLowerCase() === 'license' ||
+              f.toLowerCase() === '.gitignore';
+            const repoMetaOnly = allFiles.length > 0 && allFiles.every(isRepoMeta);
+
+            let description = lines.join('\n\n');
+            if (repoMetaOnly) {
+              description += '\n\n> *Repo / issue template / docs change only — no need to run **`Check for Updates.exe`**.*';
+            } else {
+              description += '\n\n> **How to update:** Close Mod Manager and run **`Check for Updates.exe`**.';
+            }
+            if (description.length > 4000) {
+              description = description.slice(0, 3990) + '…';
+            }
+
             const fileStats = [];
             if (added.size) fileStats.push(`+${added.size} added`);
             if (modified.size) fileStats.push(`~${modified.size} updated`);
             if (removed.size) fileStats.push(`-${removed.size} removed`);
 
+            const titlePrefix = repoMetaOnly
+              ? 'SSF2 Mod Manager — Repo / GitHub Update'
+              : 'SSF2 Beta Mod Manager Update';
             const embed = {
               title: commits.length === 1
-                ? `SSF2 Beta Mod Manager Update (${shortSha})`
-                : `SSF2 Beta Mod Manager Update (${commits.length} changes · ${shortSha})`,
+                ? `${titlePrefix} (${shortSha})`
+                : `${titlePrefix} (${commits.length} changes · ${shortSha})`,
               url: compareUrl,
               description,
-              color: 0xE63946,
+              color: repoMetaOnly ? 0x5865F2 : 0xE63946,
               fields: fileStats.length ? [{ name: 'Files Changed', value: fileStats.join(' · '), inline: true }] : [],
               footer: { text: `Pushed by ${author} · SSF2-Mod-Manager-Build` },
               timestamp: new Date().toISOString()
