@@ -1,7 +1,7 @@
 # SSF2 Beta Mod Manager
 
 > [!IMPORTANT]
-> **Found a bug or mod issue?** Report it on [GitHub Issues](https://github.com/SSF2-Mods-Official/SSF2-Mod-Manager-Build/issues) — include the mod link and logs from the **Debug** button on the main menu so we can fix it fast.
+> **Found a bug or have a feature suggestion?** Open a report or idea on [GitHub Issues](https://github.com/SSF2-Mods-Official/SSF2-Mod-Manager-Build/issues/new/choose) — for bugs, include the mod link and logs from the **Debug** button on the main menu so we can fix it fast.
 
 Plug-and-play Windows build of **SSF2 Beta Mod Manager v1.0** with **SSF2 Shell** bundled — ready to extract and play.
 
