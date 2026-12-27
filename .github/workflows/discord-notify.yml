@@ -41,10 +41,35 @@ jobs:
             const added = new Set();
             const modified = new Set();
             const removed = new Set();
-            for (const c of commits) {
-              for (const f of (c.added || [])) added.add(f);
-              for (const f of (c.modified || [])) modified.add(f);
-              for (const f of (c.removed || [])) removed.add(f);
+            try {
+              const before = context.payload.before;
+              const after = context.payload.after || head.id;
+              let files = [];
+              if (before && !/^0+$/.test(before) && after) {
+                const cmp = await github.rest.repos.compareCommits({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  base: before,
+                  head: after
+                });
+                files = cmp.data.files || [];
+              } else if (after) {
+                const cRes = await github.rest.repos.getCommit({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  ref: after
+                });
+                files = cRes.data.files || [];
+              }
+              for (const f of files) {
+                const name = f.filename || '';
+                if (!name) continue;
+                if (f.status === 'added') added.add(name);
+                else if (f.status === 'removed') removed.add(name);
+                else modified.add(name);
+              }
+            } catch (e) {
+              console.log('Could not fetch changed files via REST API:', e.message);
             }
             const allFiles = [...added, ...modified, ...removed];
             const isRepoMeta = (f) =>
