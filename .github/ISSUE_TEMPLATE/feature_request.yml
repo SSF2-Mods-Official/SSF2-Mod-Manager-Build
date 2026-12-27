@@ -1,0 +1,50 @@
+name: Feature Suggestion
+description: Suggest a new feature, quality-of-life improvement, or idea for Mod Manager or SSF2 Shell.
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Heads up before submitting
+        Thanks for sharing your ideas! Please keep in mind that **new features will take time to get to** — the main contributor to the project is focusing mostly on bug fixes and stability right now. Every suggestion is still appreciated and helps guide future updates!
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of Mod Manager or SSF2 Shell does this suggestion apply to?
+      options:
+        - Mod Manager UI / Launcher
+        - Download Mods / Importing / Modpacks
+        - In-Game Editors (CSS / Stage Select)
+        - Custom Colors / Palette Maker
+        - Music / Jukebox / Audio
+        - Game Modes / Gameplay Features
+        - Make Mods Toolkit
+        - Wiki / Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to see added or improved?
+      description: Describe your idea clearly.
+      placeholder: Describe the feature or improvement...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this be useful?
+      description: What problem does it solve, or how would it improve the experience?
+      placeholder: Explain how you or other players/modders would use this...
+    validations:
+      required: false
+  - type: textarea
+    id: extras
+    attributes:
+      label: Mockups, Examples, or Extra Context
+      description: Optional screenshots, links, or references.
+    validations:
+      required: false

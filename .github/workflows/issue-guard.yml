@@ -67,9 +67,12 @@ jobs:
               return;
             }
 
-            // 2. Friendly auto-nudge on newly opened issues missing a mod link or debug logs
+            // 2. Friendly auto-nudge on newly opened bug issues missing a mod link or debug logs
             if (!isComment && context.payload.action === 'opened' && !trusted) {
               const labels = (context.payload.issue.labels || []).map(l => (l.name || '').toLowerCase());
+              if (labels.includes('enhancement') || labels.includes('suggestion') || (context.payload.issue.title || '').toLowerCase().startsWith('[suggestion]')) {
+                return;
+              }
               const isModBug = labels.includes('mod-bug') || body.includes('### Mod Download Link');
               const missing = [];
 
