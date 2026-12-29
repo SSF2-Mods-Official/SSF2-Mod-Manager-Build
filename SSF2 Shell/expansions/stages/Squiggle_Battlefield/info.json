@@ -1,0 +1,10 @@
+{
+  "name": "Squiggle Battlefield (3D)",
+  "id": "Squiggle_Battlefield",
+  "type": "Stage",
+  "enabled": true,
+  "portedFrom": "Mesh3D",
+  "creator": "SSF2 Mesh3D",
+  "hash": "fed8b5e736ad50fa2e0bcfaea8688ba28c2b3939f37c3042cacd4de357810c30",
+  "classicUniverse": "misc"
+}

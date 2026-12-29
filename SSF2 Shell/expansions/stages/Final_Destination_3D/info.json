@@ -1,0 +1,13 @@
+{
+  "name": "Final Destination (3D)",
+  "id": "Final_Destination_3D",
+  "type": "Stage",
+  "enabled": true,
+  "portedFrom": "Mugen",
+  "creator": "xcheatdeath & WF4123",
+  "hash": "82f6ab7648ad4e6ed4d72b4715c8ae102781d6003f257a47718ee9dde510cfde",
+  "classicUniverse": "misc",
+  "displayName": "Final Destination (3D)",
+  "author": "xcheatdeath / Mesh3D",
+  "swf": "Final_Destination_3D.swf"
+}

@@ -88,7 +88,9 @@ jobs:
             if (repoMetaOnly) {
               description += '\n\n> *Repo / issue template / docs change only — no need to run **`Check for Updates.exe`**.*';
             } else if (isExperimental) {
-              description += '\n\n> **How to update:** Switch to the **Experimental** branch in Mod Manager or run **`Check for Updates.exe`**.';
+              description +=
+                '\n\n> ⚠️ **Experimental Warning:** This branch is **very new / bleeding-edge** — expect bugs, visual glitches, crashes, or occasional game locks. Your existing mods & saves are safe, and you can roll back to **Stable** anytime.' +
+                '\n\n> **How to switch to Experimental:** Open Mod Manager → **Settings** → **Build Channel** → pick **Experimental (Early test builds)** (launches **`Check for Updates.exe`** automatically). Already on Experimental? Close Mod Manager and run **`Check for Updates.exe`**.';
             } else {
               description += '\n\n> **How to update:** Close Mod Manager and run **`Check for Updates.exe`**.';
             }

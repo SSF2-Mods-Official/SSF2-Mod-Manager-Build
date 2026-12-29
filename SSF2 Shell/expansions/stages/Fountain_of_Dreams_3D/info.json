@@ -1,0 +1,10 @@
+{
+  "name": "Fountain of Dreams (3D)",
+  "id": "Fountain_of_Dreams_3D",
+  "type": "Stage",
+  "enabled": true,
+  "portedFrom": "Mesh3D",
+  "creator": "HAL / Melee / Mesh3D",
+  "hash": "dee332f27e91b84ee989fe2fd35dfa0ec9063ae7f3ce01de28e16c024da0192b",
+  "classicUniverse": "kirby"
+}

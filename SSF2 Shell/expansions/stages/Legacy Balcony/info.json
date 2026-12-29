@@ -1,0 +1,13 @@
+{
+  "name": "Legacy Balcony",
+  "id": "Legacy_Balcony",
+  "type": "Stage",
+  "enabled": true,
+  "portedFrom": "Mugen",
+  "creator": "TheSaiyanRanger & MatreroG",
+  "description": "Alt: https://www.mediafire.com/file/j5x3xstyq0eb9q0/LegacyBalcony_Stage1.1%25261.0.rar/file",
+  "download": "https://gamebanana.com/mods/763162",
+  "gamebanana": 763162,
+  "hash": "6856b3058f99e93b08868dabc197303f929618a4670ffff13a028e034b39c69b",
+  "classicUniverse": "misc"
+}

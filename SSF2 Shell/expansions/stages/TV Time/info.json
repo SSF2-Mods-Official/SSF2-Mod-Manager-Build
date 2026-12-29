@@ -1,0 +1,13 @@
+{
+  "name": "TV Time",
+  "id": "TV_Time",
+  "type": "Stage",
+  "enabled": true,
+  "portedFrom": "Mugen",
+  "creator": "EndMario",
+  "description": "A Stage based on Tenna's boss fight in Deltarune Chapter 3. It cycles between four different areas.",
+  "download": "https://gamebanana.com/mods/762729",
+  "gamebanana": 762729,
+  "hash": "7915bd8fd8586cca127de7b904c567ab0dba71591a34f4ea4d4cb2d3547134ea",
+  "classicUniverse": "misc"
+}

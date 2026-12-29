@@ -5,7 +5,6 @@ Build/expansions/
 SSF2 Shell/expansions/*
 !SSF2 Shell/expansions/intros/
 SSF2 Shell/expansions/intros/*
-!SSF2 Shell/expansions/intros/*.flv
 !SSF2 Shell/expansions/intros/*.mp4
 !SSF2 Shell/expansions/intros/info.json
 !SSF2 Shell/expansions/character/
@@ -13,6 +12,26 @@ SSF2 Shell/expansions/character/*
 !SSF2 Shell/expansions/character/sandbag Command Bag/
 !SSF2 Shell/expansions/character/sandbag Milk Bag/
 !SSF2 Shell/expansions/character/sandbag Perhaps Sandbag/
+!SSF2 Shell/expansions/stages/
+SSF2 Shell/expansions/stages/*
+!SSF2 Shell/expansions/stages/Final_Destination_3D/
+!SSF2 Shell/expansions/stages/Fountain_of_Dreams_3D/
+!SSF2 Shell/expansions/stages/Squiggle_Battlefield/
+!SSF2 Shell/expansions/stages/Legacy Balcony/
+!SSF2 Shell/expansions/stages/TV Time/
+!SSF2 Shell/expansions/songs/
+SSF2 Shell/expansions/songs/*
+!SSF2 Shell/expansions/songs/Uploaded Songs/
+SSF2 Shell/expansions/songs/Uploaded Songs/*
+!SSF2 Shell/expansions/songs/Uploaded Songs/bgm_legacy_balcony_1.mp3
+!SSF2 Shell/expansions/songs/Uploaded Songs/bgm_tv_time_1.mp3
+# Local/generated build junk & caches
+*.old
+**/__pycache__/
+dxgi_compositor_poc/
+runtime/jre/
+tester-build.flag
+.ssf2-build-number
 # Files Check for Updates set aside because the update replaced them.
 runtime/update-backup/
 Peptide/
