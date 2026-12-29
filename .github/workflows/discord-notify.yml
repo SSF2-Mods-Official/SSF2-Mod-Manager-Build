@@ -2,7 +2,7 @@ name: Discord Build Update Notification
 
 on:
   push:
-    branches: [master]
+    branches: [master, experimental]
 
 jobs:
   notify:
@@ -11,12 +11,17 @@ jobs:
       - name: Send rich Discord embed
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_EXPERIMENTAL_WEBHOOK_URL: ${{ secrets.DISCORD_EXPERIMENTAL_WEBHOOK_URL }}
         uses: actions/github-script@v7
         with:
           script: |
-            const webhookUrl = process.env.DISCORD_WEBHOOK_URL;
+            const branch = (context.ref || '').replace(/^refs\/heads\//, '') || 'master';
+            const isExperimental = branch === 'experimental';
+            const webhookUrl = isExperimental
+              ? process.env.DISCORD_EXPERIMENTAL_WEBHOOK_URL
+              : process.env.DISCORD_WEBHOOK_URL;
             if (!webhookUrl) {
-              console.log('DISCORD_WEBHOOK_URL secret is not set; skipping.');
+              console.log(`Webhook secret for branch '${branch}' is not set; skipping.`);
               return;
             }
 
@@ -29,7 +34,7 @@ jobs:
             const head = context.payload.head_commit || commits[commits.length - 1];
             const shortSha = (head.id || '').slice(0, 7);
             const author = (head.author && (head.author.username || head.author.name)) || context.actor;
-            const compareUrl = context.payload.compare || head.url || `https://github.com/${context.repo.owner}/${context.repo.repo}/commits/master`;
+            const compareUrl = context.payload.compare || head.url || `https://github.com/${context.repo.owner}/${context.repo.repo}/commits/${branch}`;
 
             // Build full, untruncated commit list (Discord allows up to 4096 chars in embed description)
             const lines = commits.map(c => {
@@ -82,6 +87,8 @@ jobs:
             let description = lines.join('\n\n');
             if (repoMetaOnly) {
               description += '\n\n> *Repo / issue template / docs change only — no need to run **`Check for Updates.exe`**.*';
+            } else if (isExperimental) {
+              description += '\n\n> **How to update:** Switch to the **Experimental** branch in Mod Manager or run **`Check for Updates.exe`**.';
             } else {
               description += '\n\n> **How to update:** Close Mod Manager and run **`Check for Updates.exe`**.';
             }
@@ -94,18 +101,18 @@ jobs:
             if (modified.size) fileStats.push(`~${modified.size} updated`);
             if (removed.size) fileStats.push(`-${removed.size} removed`);
 
-            const titlePrefix = repoMetaOnly
-              ? 'SSF2 Mod Manager — Repo / GitHub Update'
-              : 'SSF2 Beta Mod Manager Update';
+            const titlePrefix = isExperimental
+              ? (repoMetaOnly ? 'SSF2 Experimental — Repo / GitHub Update' : 'SSF2 Experimental Build Update')
+              : (repoMetaOnly ? 'SSF2 Mod Manager — Repo / GitHub Update' : 'SSF2 Beta Mod Manager Update');
             const embed = {
               title: commits.length === 1
                 ? `${titlePrefix} (${shortSha})`
                 : `${titlePrefix} (${commits.length} changes · ${shortSha})`,
               url: compareUrl,
               description,
-              color: repoMetaOnly ? 0x5865F2 : 0xE63946,
+              color: repoMetaOnly ? 0x5865F2 : (isExperimental ? 0xF59E0B : 0xE63946),
               fields: fileStats.length ? [{ name: 'Files Changed', value: fileStats.join(' · '), inline: true }] : [],
-              footer: { text: `Pushed by ${author} · SSF2-Mod-Manager-Build` },
+              footer: { text: isExperimental ? `Pushed by ${author} · SSF2-Mod-Manager-Build (experimental)` : `Pushed by ${author} · SSF2-Mod-Manager-Build` },
               timestamp: new Date().toISOString()
             };
 
@@ -113,7 +120,7 @@ jobs:
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({
-                username: 'SSF2 Mod Manager Updates',
+                username: isExperimental ? 'SSF2 Experimental Updates' : 'SSF2 Mod Manager Updates',
                 embeds: [embed]
               })
             });
