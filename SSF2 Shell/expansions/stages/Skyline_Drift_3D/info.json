@@ -1,0 +1,11 @@
+{
+  "name": "Skyline Drift 3D",
+  "id": "Skyline_Drift_3D",
+  "type": "Stage",
+  "targetTest": false,
+  "enabled": true,
+  "portedFrom": "StageBuilder",
+  "creator": "SSF2 Stage Builder",
+  "classicUniverse": "misc",
+  "stageBuilderMode": "3d"
+}

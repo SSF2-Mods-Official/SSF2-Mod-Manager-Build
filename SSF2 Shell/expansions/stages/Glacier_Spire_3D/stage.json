@@ -1,0 +1,300 @@
+{
+  "id": "Glacier_Spire_3D",
+  "name": "Glacier Spire 3D",
+  "mode": "3d",
+  "size": 1,
+  "author": "SSF2 Stage Builder",
+  "bgColor": 5613788,
+  "stockBg": "snowpointtemple",
+  "bgImg": "",
+  "bgVideoFile": "",
+  "mgImg": "",
+  "terrainImg": "",
+  "fgImg": "",
+  "bgm": "bgm_snowpointtemplemedley",
+  "hueMode": 0,
+  "fxMode": 2,
+  "targetTest": false,
+  "targets": [],
+  "camBounds": {
+    "x": -450,
+    "y": -290,
+    "w": 900,
+    "h": 510
+  },
+  "deathBounds": {
+    "x": -660,
+    "y": -520,
+    "w": 1320,
+    "h": 920
+  },
+  "smashBallBounds": {
+    "x": -260,
+    "y": -150,
+    "w": 520,
+    "h": 190
+  },
+  "itemBounds": {
+    "x": -210,
+    "y": -140,
+    "w": 420,
+    "h": 18
+  },
+  "shapes": [
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "ice",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -320,
+          "y": 140
+        },
+        {
+          "x": -190,
+          "y": -155
+        },
+        {
+          "x": -70,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "ice",
+      "color": 15857145,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -90,
+          "y": 140
+        },
+        {
+          "x": 30,
+          "y": -195
+        },
+        {
+          "x": 150,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "ice",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 90,
+          "y": 140
+        },
+        {
+          "x": 220,
+          "y": -145
+        },
+        {
+          "x": 330,
+          "y": 140
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "ice",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -252,
+          "y": 62
+        },
+        {
+          "x": 252,
+          "y": 62
+        },
+        {
+          "x": 210,
+          "y": 110
+        },
+        {
+          "x": 80,
+          "y": 154
+        },
+        {
+          "x": -90,
+          "y": 148
+        },
+        {
+          "x": -220,
+          "y": 108
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "ice",
+      "color": 15857145,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -212,
+          "y": -10
+        },
+        {
+          "x": -100,
+          "y": -10
+        },
+        {
+          "x": -100,
+          "y": 6
+        },
+        {
+          "x": -212,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "ice",
+      "color": 15857145,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 100,
+          "y": -10
+        },
+        {
+          "x": 212,
+          "y": -10
+        },
+        {
+          "x": 212,
+          "y": 6
+        },
+        {
+          "x": 100,
+          "y": 6
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "vert",
+      "moveAmp": 48,
+      "moveSpeed": 0.85,
+      "pts": [
+        {
+          "x": -56,
+          "y": -72
+        },
+        {
+          "x": 56,
+          "y": -72
+        },
+        {
+          "x": 56,
+          "y": -56
+        },
+        {
+          "x": -56,
+          "y": -56
+        }
+      ]
+    }
+  ],
+  "ledges": [
+    {
+      "x": -252,
+      "y": 62,
+      "right": false
+    },
+    {
+      "x": 252,
+      "y": 62,
+      "right": true
+    }
+  ],
+  "spawns": [
+    {
+      "x": -140,
+      "y": 58
+    },
+    {
+      "x": 140,
+      "y": 58
+    },
+    {
+      "x": -54,
+      "y": 58
+    },
+    {
+      "x": 54,
+      "y": 58
+    }
+  ],
+  "beacons": [
+    {
+      "x": -215,
+      "y": 40
+    },
+    {
+      "x": 0,
+      "y": 40
+    },
+    {
+      "x": 215,
+      "y": 40
+    },
+    {
+      "x": -156,
+      "y": -32
+    },
+    {
+      "x": 156,
+      "y": -32
+    },
+    {
+      "x": 0,
+      "y": -92
+    }
+  ]
+}

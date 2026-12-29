@@ -1,0 +1,346 @@
+{
+  "id": "Prism_Sanctuary_3D",
+  "name": "Prism Sanctuary 3D",
+  "mode": "3d",
+  "size": 1,
+  "author": "SSF2 Stage Builder",
+  "bgColor": 12891645,
+  "stockBg": "palutenasshrine",
+  "bgImg": "",
+  "bgVideoFile": "",
+  "mgImg": "",
+  "terrainImg": "",
+  "fgImg": "",
+  "bgm": "bgm_palaceinthesky",
+  "hueMode": 1,
+  "fxMode": 2,
+  "targetTest": false,
+  "targets": [],
+  "camBounds": {
+    "x": -450,
+    "y": -290,
+    "w": 900,
+    "h": 510
+  },
+  "deathBounds": {
+    "x": -660,
+    "y": -520,
+    "w": 1320,
+    "h": 920
+  },
+  "smashBallBounds": {
+    "x": -260,
+    "y": -150,
+    "w": 520,
+    "h": 190
+  },
+  "itemBounds": {
+    "x": -210,
+    "y": -140,
+    "w": 420,
+    "h": 18
+  },
+  "shapes": [
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -210,
+          "y": 80
+        },
+        {
+          "x": -176,
+          "y": -165
+        },
+        {
+          "x": -142,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -42,
+          "y": 80
+        },
+        {
+          "x": 0,
+          "y": -210
+        },
+        {
+          "x": 42,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 142,
+          "y": 80
+        },
+        {
+          "x": 176,
+          "y": -165
+        },
+        {
+          "x": 210,
+          "y": 80
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -244,
+          "y": 60
+        },
+        {
+          "x": 244,
+          "y": 60
+        },
+        {
+          "x": 204,
+          "y": 118
+        },
+        {
+          "x": 0,
+          "y": 158
+        },
+        {
+          "x": -204,
+          "y": 118
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "vert",
+      "moveAmp": 36,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -210,
+          "y": -24
+        },
+        {
+          "x": -92,
+          "y": -24
+        },
+        {
+          "x": -92,
+          "y": -8
+        },
+        {
+          "x": -210,
+          "y": -8
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "vert",
+      "moveAmp": 36,
+      "moveSpeed": 1.1,
+      "pts": [
+        {
+          "x": 92,
+          "y": -24
+        },
+        {
+          "x": 210,
+          "y": -24
+        },
+        {
+          "x": 210,
+          "y": -8
+        },
+        {
+          "x": 92,
+          "y": -8
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 15857145,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -72,
+          "y": -108
+        },
+        {
+          "x": 72,
+          "y": -108
+        },
+        {
+          "x": 72,
+          "y": -92
+        },
+        {
+          "x": -72,
+          "y": -92
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -270,
+          "y": 120
+        },
+        {
+          "x": -245,
+          "y": 92
+        },
+        {
+          "x": -225,
+          "y": 132
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 225,
+          "y": 132
+        },
+        {
+          "x": 245,
+          "y": 92
+        },
+        {
+          "x": 270,
+          "y": 120
+        }
+      ]
+    }
+  ],
+  "ledges": [
+    {
+      "x": -244,
+      "y": 60,
+      "right": false
+    },
+    {
+      "x": 244,
+      "y": 60,
+      "right": true
+    }
+  ],
+  "spawns": [
+    {
+      "x": -130,
+      "y": 56
+    },
+    {
+      "x": 130,
+      "y": 56
+    },
+    {
+      "x": -50,
+      "y": 56
+    },
+    {
+      "x": 50,
+      "y": 56
+    }
+  ],
+  "beacons": [
+    {
+      "x": -210,
+      "y": 38
+    },
+    {
+      "x": 0,
+      "y": 38
+    },
+    {
+      "x": 210,
+      "y": 38
+    },
+    {
+      "x": -150,
+      "y": -44
+    },
+    {
+      "x": 150,
+      "y": -44
+    },
+    {
+      "x": 0,
+      "y": -128
+    }
+  ]
+}

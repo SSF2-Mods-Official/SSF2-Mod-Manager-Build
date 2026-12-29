@@ -1,0 +1,480 @@
+{
+  "name": "Neon Target Gauntlet 3D",
+  "terrainImg": "",
+  "shapes": [
+    {
+      "color": 8141549,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "bg",
+      "mat": "glass",
+      "kind": "solid",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": -360,
+          "y": -190
+        },
+        {
+          "x": -328,
+          "y": -190
+        },
+        {
+          "x": -328,
+          "y": 170
+        },
+        {
+          "x": -360,
+          "y": 170
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 440020,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "bg",
+      "mat": "glass",
+      "kind": "solid",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": 328,
+          "y": -190
+        },
+        {
+          "x": 360,
+          "y": -190
+        },
+        {
+          "x": 360,
+          "y": 170
+        },
+        {
+          "x": 328,
+          "y": 170
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 2565930,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "metal",
+      "kind": "solid",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": -340,
+          "y": 74
+        },
+        {
+          "x": -180,
+          "y": 74
+        },
+        {
+          "x": -180,
+          "y": 134
+        },
+        {
+          "x": -340,
+          "y": 134
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 859360,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "glass",
+      "kind": "solid",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": -104,
+          "y": 54
+        },
+        {
+          "x": 104,
+          "y": 54
+        },
+        {
+          "x": 104,
+          "y": 128
+        },
+        {
+          "x": -104,
+          "y": 128
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 2565930,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "metal",
+      "kind": "solid",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": 180,
+          "y": 74
+        },
+        {
+          "x": 340,
+          "y": 74
+        },
+        {
+          "x": 340,
+          "y": 134
+        },
+        {
+          "x": 180,
+          "y": 134
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 440020,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "squiggle",
+      "kind": "plat",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": -320,
+          "y": -48
+        },
+        {
+          "x": -210,
+          "y": -48
+        },
+        {
+          "x": -210,
+          "y": -32
+        },
+        {
+          "x": -320,
+          "y": -32
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 440020,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "squiggle",
+      "kind": "plat",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": 210,
+          "y": -48
+        },
+        {
+          "x": 320,
+          "y": -48
+        },
+        {
+          "x": 320,
+          "y": -32
+        },
+        {
+          "x": 210,
+          "y": -32
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 15381256,
+      "texFile": "",
+      "moveSpeed": 0.9,
+      "layer": "play",
+      "mat": "glass",
+      "kind": "plat",
+      "moveMode": "off",
+      "pts": [
+        {
+          "x": -90,
+          "y": -96
+        },
+        {
+          "x": 90,
+          "y": -96
+        },
+        {
+          "x": 90,
+          "y": -80
+        },
+        {
+          "x": -90,
+          "y": -80
+        }
+      ],
+      "outline": true,
+      "moveAmp": 80
+    },
+    {
+      "color": 8141549,
+      "texFile": "",
+      "moveSpeed": 1,
+      "layer": "play",
+      "mat": "squiggle",
+      "kind": "plat",
+      "moveMode": "horiz",
+      "pts": [
+        {
+          "x": -210,
+          "y": -156
+        },
+        {
+          "x": -110,
+          "y": -156
+        },
+        {
+          "x": -110,
+          "y": -140
+        },
+        {
+          "x": -210,
+          "y": -140
+        }
+      ],
+      "outline": true,
+      "moveAmp": 46
+    },
+    {
+      "color": 8141549,
+      "texFile": "",
+      "moveSpeed": -1,
+      "layer": "play",
+      "mat": "squiggle",
+      "kind": "plat",
+      "moveMode": "horiz",
+      "pts": [
+        {
+          "x": 110,
+          "y": -156
+        },
+        {
+          "x": 210,
+          "y": -156
+        },
+        {
+          "x": 210,
+          "y": -140
+        },
+        {
+          "x": 110,
+          "y": -140
+        }
+      ],
+      "outline": true,
+      "moveAmp": 46
+    }
+  ],
+  "deathBounds": {
+    "h": 1160,
+    "x": -860,
+    "w": 1720,
+    "y": -640
+  },
+  "ledges": [
+    {
+      "x": -340,
+      "right": false,
+      "y": 74
+    },
+    {
+      "x": -180,
+      "right": true,
+      "y": 74
+    },
+    {
+      "x": -104,
+      "right": false,
+      "y": 54
+    },
+    {
+      "x": 104,
+      "right": true,
+      "y": 54
+    },
+    {
+      "x": 180,
+      "right": false,
+      "y": 74
+    },
+    {
+      "x": 340,
+      "right": true,
+      "y": 74
+    }
+  ],
+  "bgm": "bgm_breakthetargets",
+  "fxMode": 2,
+  "id": "Neon_Target_Gauntlet_3D",
+  "beacons": [
+    {
+      "x": -260,
+      "y": 52
+    },
+    {
+      "x": 0,
+      "y": 32
+    },
+    {
+      "x": 260,
+      "y": 52
+    }
+  ],
+  "hueMode": 0,
+  "itemBounds": {
+    "h": 18,
+    "x": -320,
+    "w": 640,
+    "y": -180
+  },
+  "mgImg": "",
+  "stockBg": "tinystage",
+  "targetStyle": "targettest_megaman",
+  "bgColor": 12891645,
+  "bgVideoFile": "",
+  "bgImg": "",
+  "size": 2,
+  "smashBallBounds": {
+    "h": 260,
+    "x": -380,
+    "w": 760,
+    "y": -210
+  },
+  "camBounds": {
+    "h": 660,
+    "x": -600,
+    "w": 1200,
+    "y": -360
+  },
+  "spawns": [
+    {
+      "x": 0,
+      "y": 50
+    },
+    {
+      "x": -60,
+      "y": 50
+    },
+    {
+      "x": 60,
+      "y": 50
+    },
+    {
+      "x": 0,
+      "y": -100
+    }
+  ],
+  "targets": [
+    {
+      "x": -265,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": 34,
+      "moveMode": "off",
+      "moveAmp": 50
+    },
+    {
+      "x": 265,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": 34,
+      "moveMode": "off",
+      "moveAmp": 50
+    },
+    {
+      "x": -265,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": -92,
+      "moveMode": "off",
+      "moveAmp": 50
+    },
+    {
+      "x": 265,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": -92,
+      "moveMode": "off",
+      "moveAmp": 50
+    },
+    {
+      "x": 0,
+      "moveSpeed": 1.4,
+      "r": 18,
+      "y": -146,
+      "moveMode": "horiz",
+      "moveAmp": 75
+    },
+    {
+      "x": -142,
+      "moveSpeed": 1.3,
+      "r": 18,
+      "y": 12,
+      "moveMode": "vert",
+      "moveAmp": 52
+    },
+    {
+      "x": 142,
+      "moveSpeed": 1.3,
+      "r": 18,
+      "y": 12,
+      "moveMode": "vert",
+      "moveAmp": 52
+    },
+    {
+      "x": -348,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": -136,
+      "moveMode": "off",
+      "moveAmp": 40
+    },
+    {
+      "x": 348,
+      "moveSpeed": 1,
+      "r": 18,
+      "y": -136,
+      "moveMode": "off",
+      "moveAmp": 40
+    },
+    {
+      "x": 0,
+      "moveSpeed": 1.6,
+      "r": 18,
+      "y": -222,
+      "moveMode": "circle",
+      "moveAmp": 42
+    }
+  ],
+  "fgImg": "",
+  "mode": "2d",
+  "targetTest": true
+}

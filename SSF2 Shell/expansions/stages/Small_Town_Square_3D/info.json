@@ -1,0 +1,11 @@
+{
+  "name": "Small Town Square 3D",
+  "id": "Small_Town_Square_3D",
+  "type": "Stage",
+  "targetTest": false,
+  "enabled": true,
+  "portedFrom": "StageBuilder",
+  "creator": "SSF2 Stage Builder",
+  "classicUniverse": "misc",
+  "stageBuilderMode": "3d"
+}

@@ -1,0 +1,556 @@
+{
+  "id": "Metropolis_Arena_3D",
+  "name": "Metropolis Mega-Arena 3D",
+  "mode": "3d",
+  "size": 5,
+  "author": "SSF2 Stage Builder",
+  "bgColor": 988970,
+  "stockBg": "saffroncity",
+  "bgImg": "",
+  "bgVideoFile": "",
+  "mgImg": "",
+  "terrainImg": "",
+  "fgImg": "",
+  "bgm": "bgm_bigblue",
+  "hueMode": 0,
+  "fxMode": 2,
+  "targetTest": false,
+  "targets": [],
+  "camBounds": {
+    "x": -880,
+    "y": -500,
+    "w": 1760,
+    "h": 960
+  },
+  "deathBounds": {
+    "x": -1210,
+    "y": -820,
+    "w": 2420,
+    "h": 1520
+  },
+  "smashBallBounds": {
+    "x": -680,
+    "y": -320,
+    "w": 1360,
+    "h": 380
+  },
+  "itemBounds": {
+    "x": -620,
+    "y": -280,
+    "w": 1240,
+    "h": 18
+  },
+  "shapes": [
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 859360,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -760,
+          "y": -340
+        },
+        {
+          "x": -610,
+          "y": -340
+        },
+        {
+          "x": -610,
+          "y": 300
+        },
+        {
+          "x": -760,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -410,
+          "y": -400
+        },
+        {
+          "x": -250,
+          "y": -400
+        },
+        {
+          "x": -250,
+          "y": 300
+        },
+        {
+          "x": -410,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -95,
+          "y": -430
+        },
+        {
+          "x": 95,
+          "y": -430
+        },
+        {
+          "x": 95,
+          "y": 300
+        },
+        {
+          "x": -95,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 250,
+          "y": -390
+        },
+        {
+          "x": 410,
+          "y": -390
+        },
+        {
+          "x": 410,
+          "y": 300
+        },
+        {
+          "x": 250,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 610,
+          "y": -330
+        },
+        {
+          "x": 760,
+          "y": -330
+        },
+        {
+          "x": 760,
+          "y": 300
+        },
+        {
+          "x": 610,
+          "y": 300
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "stone",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -760,
+          "y": 108
+        },
+        {
+          "x": -420,
+          "y": 108
+        },
+        {
+          "x": -420,
+          "y": 260
+        },
+        {
+          "x": -760,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 3359061,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -320,
+          "y": 132
+        },
+        {
+          "x": 320,
+          "y": 132
+        },
+        {
+          "x": 320,
+          "y": 260
+        },
+        {
+          "x": -320,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "stone",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 420,
+          "y": 92
+        },
+        {
+          "x": 760,
+          "y": 92
+        },
+        {
+          "x": 760,
+          "y": 260
+        },
+        {
+          "x": 420,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -680,
+          "y": -24
+        },
+        {
+          "x": -480,
+          "y": -24
+        },
+        {
+          "x": -480,
+          "y": -8
+        },
+        {
+          "x": -680,
+          "y": -8
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 480,
+          "y": -40
+        },
+        {
+          "x": 680,
+          "y": -40
+        },
+        {
+          "x": 680,
+          "y": -24
+        },
+        {
+          "x": 480,
+          "y": -24
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -220,
+          "y": -108
+        },
+        {
+          "x": 220,
+          "y": -108
+        },
+        {
+          "x": 220,
+          "y": -90
+        },
+        {
+          "x": -220,
+          "y": -90
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "squiggle",
+      "color": 15381256,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -110,
+          "y": -220
+        },
+        {
+          "x": 110,
+          "y": -220
+        },
+        {
+          "x": 110,
+          "y": -204
+        },
+        {
+          "x": -110,
+          "y": -204
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "squiggle",
+      "color": 14229046,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "horiz",
+      "moveAmp": 290,
+      "moveSpeed": 1.0,
+      "pts": [
+        {
+          "x": -90,
+          "y": 18
+        },
+        {
+          "x": 90,
+          "y": 18
+        },
+        {
+          "x": 90,
+          "y": 34
+        },
+        {
+          "x": -90,
+          "y": 34
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "metal",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "circle",
+      "moveAmp": 58,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -410,
+          "y": -128
+        },
+        {
+          "x": -320,
+          "y": -128
+        },
+        {
+          "x": -320,
+          "y": -112
+        },
+        {
+          "x": -410,
+          "y": -112
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "metal",
+      "color": 8141549,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "circle",
+      "moveAmp": 58,
+      "moveSpeed": -0.9,
+      "pts": [
+        {
+          "x": 320,
+          "y": -128
+        },
+        {
+          "x": 410,
+          "y": -128
+        },
+        {
+          "x": 410,
+          "y": -112
+        },
+        {
+          "x": 320,
+          "y": -112
+        }
+      ]
+    }
+  ],
+  "ledges": [
+    {
+      "x": -760,
+      "y": 108,
+      "right": false
+    },
+    {
+      "x": -420,
+      "y": 108,
+      "right": true
+    },
+    {
+      "x": -320,
+      "y": 132,
+      "right": false
+    },
+    {
+      "x": 320,
+      "y": 132,
+      "right": true
+    },
+    {
+      "x": 420,
+      "y": 92,
+      "right": false
+    },
+    {
+      "x": 760,
+      "y": 92,
+      "right": true
+    }
+  ],
+  "spawns": [
+    {
+      "x": -580,
+      "y": 104
+    },
+    {
+      "x": 580,
+      "y": 88
+    },
+    {
+      "x": -120,
+      "y": 128
+    },
+    {
+      "x": 120,
+      "y": 128
+    }
+  ],
+  "beacons": [
+    {
+      "x": -620,
+      "y": 86
+    },
+    {
+      "x": -200,
+      "y": 110
+    },
+    {
+      "x": 0,
+      "y": 110
+    },
+    {
+      "x": 200,
+      "y": 110
+    },
+    {
+      "x": 620,
+      "y": 70
+    },
+    {
+      "x": 0,
+      "y": -130
+    }
+  ]
+}

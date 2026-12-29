@@ -1,0 +1,11 @@
+{
+  "type": "TargetTest",
+  "name": "Neon Target Gauntlet 3D",
+  "classicUniverse": "misc",
+  "id": "Neon_Target_Gauntlet_3D",
+  "portedFrom": "StageBuilder",
+  "stageBuilderMode": "2d",
+  "enabled": true,
+  "creator": "Stage Builder",
+  "targetTest": true
+}

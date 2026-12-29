@@ -1,0 +1,381 @@
+{
+  "id": "Orbit_Foundry_3D",
+  "name": "Orbit Foundry 3D",
+  "mode": "3d",
+  "size": 1,
+  "author": "SSF2 Stage Builder",
+  "bgColor": 988970,
+  "stockBg": "bowserscastle",
+  "bgImg": "",
+  "bgVideoFile": "",
+  "mgImg": "",
+  "terrainImg": "",
+  "fgImg": "",
+  "bgm": "bgm_metalcavern",
+  "hueMode": 0,
+  "fxMode": 0,
+  "targetTest": false,
+  "targets": [],
+  "camBounds": {
+    "x": -450,
+    "y": -290,
+    "w": 900,
+    "h": 510
+  },
+  "deathBounds": {
+    "x": -660,
+    "y": -520,
+    "w": 1320,
+    "h": 920
+  },
+  "smashBallBounds": {
+    "x": -260,
+    "y": -150,
+    "w": 520,
+    "h": 190
+  },
+  "itemBounds": {
+    "x": -210,
+    "y": -140,
+    "w": 420,
+    "h": 18
+  },
+  "shapes": [
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "lava",
+      "color": 14229046,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 82,
+          "y": -30
+        },
+        {
+          "x": 76,
+          "y": 1
+        },
+        {
+          "x": 58,
+          "y": 28
+        },
+        {
+          "x": 31,
+          "y": 46
+        },
+        {
+          "x": 0,
+          "y": 52
+        },
+        {
+          "x": -31,
+          "y": 46
+        },
+        {
+          "x": -58,
+          "y": 28
+        },
+        {
+          "x": -76,
+          "y": 1
+        },
+        {
+          "x": -82,
+          "y": -30
+        },
+        {
+          "x": -76,
+          "y": -61
+        },
+        {
+          "x": -58,
+          "y": -88
+        },
+        {
+          "x": -31,
+          "y": -106
+        },
+        {
+          "x": 0,
+          "y": -112
+        },
+        {
+          "x": 31,
+          "y": -106
+        },
+        {
+          "x": 58,
+          "y": -88
+        },
+        {
+          "x": 76,
+          "y": -61
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -220,
+          "y": -170
+        },
+        {
+          "x": -184,
+          "y": -170
+        },
+        {
+          "x": -184,
+          "y": 150
+        },
+        {
+          "x": -220,
+          "y": 150
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 184,
+          "y": -170
+        },
+        {
+          "x": 220,
+          "y": -170
+        },
+        {
+          "x": 220,
+          "y": 150
+        },
+        {
+          "x": 184,
+          "y": 150
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -236,
+          "y": 62
+        },
+        {
+          "x": 236,
+          "y": 62
+        },
+        {
+          "x": 216,
+          "y": 124
+        },
+        {
+          "x": -216,
+          "y": 124
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "lava",
+      "color": 14229046,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -150,
+          "y": 118
+        },
+        {
+          "x": 150,
+          "y": 118
+        },
+        {
+          "x": 150,
+          "y": 148
+        },
+        {
+          "x": -150,
+          "y": 148
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "metal",
+      "color": 15381256,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "circle",
+      "moveAmp": 56,
+      "moveSpeed": 1.0,
+      "pts": [
+        {
+          "x": -192,
+          "y": -32
+        },
+        {
+          "x": -88,
+          "y": -32
+        },
+        {
+          "x": -88,
+          "y": -16
+        },
+        {
+          "x": -192,
+          "y": -16
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "metal",
+      "color": 15381256,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "circle",
+      "moveAmp": 56,
+      "moveSpeed": -1.0,
+      "pts": [
+        {
+          "x": 88,
+          "y": -32
+        },
+        {
+          "x": 192,
+          "y": -32
+        },
+        {
+          "x": 192,
+          "y": -16
+        },
+        {
+          "x": 88,
+          "y": -16
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "lava",
+      "color": 14229046,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -60,
+          "y": -112
+        },
+        {
+          "x": 60,
+          "y": -112
+        },
+        {
+          "x": 60,
+          "y": -96
+        },
+        {
+          "x": -60,
+          "y": -96
+        }
+      ]
+    }
+  ],
+  "ledges": [
+    {
+      "x": -236,
+      "y": 62,
+      "right": false
+    },
+    {
+      "x": 236,
+      "y": 62,
+      "right": true
+    }
+  ],
+  "spawns": [
+    {
+      "x": -130,
+      "y": 58
+    },
+    {
+      "x": 130,
+      "y": 58
+    },
+    {
+      "x": -48,
+      "y": 58
+    },
+    {
+      "x": 48,
+      "y": 58
+    }
+  ],
+  "beacons": [
+    {
+      "x": -200,
+      "y": 40
+    },
+    {
+      "x": 0,
+      "y": 40
+    },
+    {
+      "x": 200,
+      "y": 40
+    },
+    {
+      "x": -140,
+      "y": -52
+    },
+    {
+      "x": 140,
+      "y": -52
+    },
+    {
+      "x": 0,
+      "y": -132
+    }
+  ]
+}

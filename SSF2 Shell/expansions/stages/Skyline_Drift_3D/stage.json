@@ -1,0 +1,329 @@
+{
+  "id": "Skyline_Drift_3D",
+  "name": "Skyline Drift 3D",
+  "mode": "3d",
+  "size": 2,
+  "author": "SSF2 Stage Builder",
+  "bgColor": 988970,
+  "stockBg": "centralhighway",
+  "bgImg": "",
+  "bgVideoFile": "",
+  "mgImg": "",
+  "terrainImg": "",
+  "fgImg": "",
+  "bgm": "bgm_mutecity",
+  "hueMode": 0,
+  "fxMode": 2,
+  "targetTest": false,
+  "targets": [],
+  "camBounds": {
+    "x": -600,
+    "y": -360,
+    "w": 1200,
+    "h": 660
+  },
+  "deathBounds": {
+    "x": -860,
+    "y": -640,
+    "w": 1720,
+    "h": 1160
+  },
+  "smashBallBounds": {
+    "x": -380,
+    "y": -210,
+    "w": 760,
+    "h": 260
+  },
+  "itemBounds": {
+    "x": -320,
+    "y": -180,
+    "w": 640,
+    "h": 18
+  },
+  "shapes": [
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -360,
+          "y": -120
+        },
+        {
+          "x": -320,
+          "y": -120
+        },
+        {
+          "x": -320,
+          "y": 180
+        },
+        {
+          "x": -360,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -120,
+          "y": -150
+        },
+        {
+          "x": -84,
+          "y": -150
+        },
+        {
+          "x": -84,
+          "y": 180
+        },
+        {
+          "x": -120,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 84,
+          "y": -150
+        },
+        {
+          "x": 120,
+          "y": -150
+        },
+        {
+          "x": 120,
+          "y": 180
+        },
+        {
+          "x": 84,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "layer": "bg",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": 320,
+          "y": -120
+        },
+        {
+          "x": 360,
+          "y": -120
+        },
+        {
+          "x": 360,
+          "y": 180
+        },
+        {
+          "x": 320,
+          "y": 180
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "metal",
+      "color": 2565930,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -310,
+          "y": 64
+        },
+        {
+          "x": 310,
+          "y": 64
+        },
+        {
+          "x": 310,
+          "y": 126
+        },
+        {
+          "x": -310,
+          "y": 126
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "solid",
+      "mat": "glass",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "off",
+      "moveAmp": 80,
+      "moveSpeed": 0.9,
+      "pts": [
+        {
+          "x": -302,
+          "y": 56
+        },
+        {
+          "x": 302,
+          "y": 56
+        },
+        {
+          "x": 302,
+          "y": 64
+        },
+        {
+          "x": -302,
+          "y": 64
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "squiggle",
+      "color": 440020,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "horiz",
+      "moveAmp": 135,
+      "moveSpeed": 1.3,
+      "pts": [
+        {
+          "x": -160,
+          "y": -18
+        },
+        {
+          "x": -36,
+          "y": -18
+        },
+        {
+          "x": -36,
+          "y": -2
+        },
+        {
+          "x": -160,
+          "y": -2
+        }
+      ]
+    },
+    {
+      "layer": "play",
+      "kind": "plat",
+      "mat": "squiggle",
+      "color": 14229046,
+      "outline": true,
+      "texFile": "",
+      "moveMode": "horiz",
+      "moveAmp": 145,
+      "moveSpeed": -1.1,
+      "pts": [
+        {
+          "x": 36,
+          "y": -98
+        },
+        {
+          "x": 160,
+          "y": -98
+        },
+        {
+          "x": 160,
+          "y": -82
+        },
+        {
+          "x": 36,
+          "y": -82
+        }
+      ]
+    }
+  ],
+  "ledges": [
+    {
+      "x": -310,
+      "y": 56,
+      "right": false
+    },
+    {
+      "x": 310,
+      "y": 56,
+      "right": true
+    }
+  ],
+  "spawns": [
+    {
+      "x": -180,
+      "y": 52
+    },
+    {
+      "x": 180,
+      "y": 52
+    },
+    {
+      "x": -64,
+      "y": 52
+    },
+    {
+      "x": 64,
+      "y": 52
+    }
+  ],
+  "beacons": [
+    {
+      "x": -270,
+      "y": 34
+    },
+    {
+      "x": -110,
+      "y": 34
+    },
+    {
+      "x": 0,
+      "y": 34
+    },
+    {
+      "x": 110,
+      "y": 34
+    },
+    {
+      "x": 270,
+      "y": 34
+    }
+  ]
+}

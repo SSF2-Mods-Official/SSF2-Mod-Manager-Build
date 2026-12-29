@@ -1,0 +1,11 @@
+{
+  "name": "Prism Sanctuary 3D",
+  "id": "Prism_Sanctuary_3D",
+  "type": "Stage",
+  "targetTest": false,
+  "enabled": true,
+  "portedFrom": "StageBuilder",
+  "creator": "SSF2 Stage Builder",
+  "classicUniverse": "misc",
+  "stageBuilderMode": "3d"
+}

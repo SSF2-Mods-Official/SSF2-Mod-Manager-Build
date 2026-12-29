@@ -1,0 +1,11 @@
+{
+  "name": "Clockwork Observatory 3D",
+  "id": "Clockwork_Observatory_3D",
+  "type": "Stage",
+  "targetTest": false,
+  "enabled": true,
+  "portedFrom": "StageBuilder",
+  "creator": "SSF2 Stage Builder",
+  "classicUniverse": "misc",
+  "stageBuilderMode": "3d"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Big City Rooftops 3D",
+  "id": "Big_City_Rooftops_3D",
+  "type": "Stage",
+  "targetTest": false,
+  "enabled": true,
+  "portedFrom": "StageBuilder",
+  "creator": "SSF2 Stage Builder",
+  "classicUniverse": "misc",
+  "stageBuilderMode": "3d"
+}
